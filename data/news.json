@@ -1,8 +1,48 @@
 {
- "updated": "2026-12-03T13:05:14.737034+00:00",
+ "updated": "2026-12-04T01:37:59.585979+00:00",
  "count": 300,
  "errors": [],
  "items": [
+  {
+   "title": "Văn bản quy phạm pháp luật đăng tải trên công báo điện tử có giá trị như văn bản gốc",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWWdzREtYYUp0ZHhzUHFnUUxsZDRVQ3BoWGFCNkdKSlBlQVBRTDdYeGRPTENZM2JfNXY4dVNoM2w3MnlaeXc2OEc1YjRIWEc1UlluOVpqQUxJY25xVzVJYTZDUU1GemZQWFYtSl9tSjBFTE00ZUpBUzUtTkZaTi1PeFZ6M0szZ243YTVUYWhicTlNXzlHcm9hWWsxcW11WkdlZFM2UGFRR19qVXdoSW1Xb1NNSHlkLU5tTlViLXV0eWFPaWdLamVRUjUwTHJsT3poT01uOWdxZDEwNUFm?oc=5",
+   "source": "xaydungchinhsach.chinhphu.vn",
+   "group": "Chính phủ",
+   "topic": "Chính sách",
+   "date": "2026-12-04T01:09:00+00:00",
+   "enriched": true,
+   "url": "https://xaydungchinhsach.chinhphu.vn/van-ban-quy-pham-phap-luat-dang-tai-tren-cong-bao-dien-tu-co-gia-tri-nhu-van-ban-goc-119261204055029994.htm"
+  },
+  {
+   "title": "Phê duyệt Kế hoạch tổng thể phát triển cơ sở hạ tầng điện hạt nhân giai đoạn đến năm 2035",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdmNwZmNGRTJ2TEdyRlU0aEp0Vk9IUVdwRlQtMGdPbnBBMFJRaHhvRERYdXpLN2pGb041NWhpSmNiUlFMeG5vTkFtRzdlWjlUX0ZOTHVwMUJ5MjMzWlRncTB3Z0poQUJRWnpzZmJ4U18wOGEycVNOdzc3aDJEMUg2cXlrTGdjR1F0UURPTDVZdG5seWtqZEN6cDh3QWlyaW5pMVF4ejF1YWdtdEpaZVhFY0xTLXE1ejFUWDJuRXpxQ3VtUVF6WkVMTWhMZw?oc=5",
+   "source": "media.chinhphu.vn",
+   "group": "Chính phủ",
+   "topic": "NLTT – Lưu trữ",
+   "date": "2026-12-03T15:59:00+00:00",
+   "enriched": true,
+   "url": "https://media.chinhphu.vn/video/phe-duyet-ke-hoach-tong-the-phat-trien-co-so-ha-tang-dien-hat-nhan-giai-doan-den-nam-2035-27675.htm"
+  },
+  {
+   "title": "Bộ trưởng Lê Mạnh Hùng làm việc với đoàn công tác tỉnh Điện Biên",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRUJTQ1NPWHdEeXphNXluX1hhZW1xWGdQZmNUd1V0SlVFVDZOSlgwS2hxYldGaVJ5MHU3MExHcFcyZzI5U3htTDBnWm5pNUdtNDdNYjdVUXhuVWFTUm1DZTUyYllTQk9sY0NPVkdGVVFKTzZJUDdGN0x0bnV0R1hzeUQxMjMyVHNlMEhiemdGWlYtVTNmM1M1MWlTVFVIdw?oc=5",
+   "source": "moit.gov.vn",
+   "group": "Bộ Công Thương",
+   "topic": "Khác",
+   "date": "2026-12-03T13:12:25+00:00",
+   "enriched": true,
+   "url": "https://moit.gov.vn/tin-tuc/bo-truong-le-manh-hung-lam-viec-voi-doan-cong-tac-tinh-dien-bien.html"
+  },
+  {
+   "title": "EVNNPT đánh giá rủi ro trong quản lý sức khỏe người lao động",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeVE4Q29lV0lwM0R2SlFucFhDZXYtUlllaEx3SVNiYlp2RTFHUGE4YlRWUDRxSTRPNUtMeTBCVU51Nk9NSklxYzFvZ2pwd1VvS21sTl95a0RiSm02NFE3TmxQMnNwU01JNHRidkVXbHJMYVpYaHJlTUdscXlENTJ2THRZVnhjZk9qRlpVekwtQTBYRzBkcnRKUHZ1ZzMxTHpZd05sRUdIaTd6SFo5WkE?oc=5",
+   "source": "npt.com.vn",
+   "group": "EVNNPT",
+   "topic": "Khác",
+   "date": "2026-12-03T12:04:00+00:00",
+   "enriched": true,
+   "url": "https://www.npt.com.vn/d6/vi-VN/news/EVNNPT-danh-gia-rui-ro-trong-quan-ly-suc-khoe-nguoi-lao-dong-6-191-12878"
+  },
   {
    "title": "Cơ hội kết nối và thúc đẩy tăng trưởng thương mại điện tử Việt Nam qua 2 diễn đàn lớn sắp diễn ra tại Hà Nội",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUUhBcXVKRDJ0amE5bldzMHNrWWc3RUdVSVpfdVQ4Z1ByQWJRZDh4ZzBXalVLQVg3NEVLQm1aTDZtRmt5dkk3bGQ2V0g0X1JxVEtFejRDVnJXT0lWbDVKcGRnZ3U2WmR3R1JsVFNfQU9PWDBreHIteXRYNXJ6OEVibkhXOEVyZk5UeS1ncEgxMGo0Z1BzZEpQeFdTV19rX3FaRHFPcmRJVHNZcnM4Q1RCcWxUbDdaZTFjaV9oTDlrZUFoNTB0OVpvTlVESkstUmZFZGd5VE85X1dvQmM?oc=5",
@@ -62,16 +102,6 @@
    "date": "2026-12-03T08:05:20+00:00",
    "enriched": true,
    "url": "https://www.mof.gov.vn/quan-ly-no-kinh-te-doi-ngoai/thong-bao/bo-truong-ngo-van-tuan-tiep-tong-giam-doc-ngan-hang-mizuho-nhat-ban."
-  },
-  {
-   "title": "Phê duyệt Kế hoạch tổng thể phát triển cơ sở hạ tầng điện hạt nhân giai đoạn đến năm 2035",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83WGEydDF6empBZlBQRUQtcXo2YmZ2REx4bFQ3UmNzQS11QTl0UTc5d1hmQzZhQWtCblFlc2FTV2g1Mm9kVklER2FObW8zZE5WWWpEODN5UHBaQQ?oc=5",
-   "source": "Cổng Thông tin điện tử Chính phủ",
-   "group": "Chính phủ",
-   "topic": "NLTT – Lưu trữ",
-   "date": "2026-12-03T07:52:00+00:00",
-   "enriched": true,
-   "url": "https://chinhphu.vn/?pageid=27160&docid=220479"
   },
   {
    "title": "EVN triển khai Tháng tri ân khách hàng - 2026",
@@ -2865,34 +2895,6 @@
    "date": "2026-11-12T23:00:00+00:00",
    "enriched": true,
    "url": "https://www.npt.com.vn/d6/vi-VN/news/EVNNPT-moi-ngan-hang-chao-canh-tranh-thu-xep-von-cho-du-an-Nang-cong-suat-Tram-bien-ap-500kV-Thanh-My-6-191-12811"
-  },
-  {
-   "title": "PGS.TS Nguyễn Thường Lạng: Cần khuyến khích mạnh hơn thương mại điện tử vùng dân tộc thiểu số và miền núi",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcnFKVVlrTkJNVS1wRjQtMGZSRnpLcDhMSTJiN0FtdVhfb3ZTVERIQ2hUX3NOWk0teHVwc1pyUEd1VFdHUUVOdW1tM0VpN3RHaUwtMUZKbnMySlh5VUtGcXFWZnRRMS1mdVhXWjNrUVBvUV9yNC05M1pwQVMzWjZoZVQtN3R2NzVoWFJ4MG5rVkNHd0ZkOWRTd1I5QlVhOFJMdWszTnI4djFja25PUlgwRDRQdkVFZ0JQSWQtYWhZLTZpM3ZfMENwMk9rWmNZakFBVk1B?oc=5",
-   "source": "moit.gov.vn",
-   "group": "Bộ Công Thương",
-   "topic": "Khác",
-   "date": "2026-11-12T15:43:40+00:00",
-   "enriched": true,
-   "url": "https://moit.gov.vn/tin-tuc/pgs.ts-nguyen-thuong-lang-can-khuyen-khich-manh-hon-thuong-mai-dien-tu-vung-dan-toc-thieu-so-va-mien-nui.html"
-  },
-  {
-   "title": "Lễ ký kết Hợp đồng BOT dự án Nhà máy Nhiệt điện Nam Định I",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbTNjMEE1T3piYmNqRjFxZWF0RUg1QzVUOU5tSWdtZGxLaUlsbjk0N21jSVRZRXpVbFpENzNIMUw3NlpESTlOajctX2RIam55bWd4cUZtOW5vZlAxdFh2akNFRWJFeTlPamZCMlVFajRJUzg2aGFTcmI4MGl0UEtyNTU0eXpIbTJyQWI0dFhxMFRwcXIyTmc?oc=5",
-   "source": "moit.gov.vn",
-   "group": "Bộ Công Thương",
-   "topic": "Dự án",
-   "date": "2026-11-12T14:35:19+00:00",
-   "enriched": true,
-   "url": "https://moit.gov.vn/tin-tuc/le-ky-ket-hop-dong-bot-du-an-nha-may-nhiet-dien-nam-dinh-i.html"
-  },
-  {
-   "title": "Bộ Công Thương: Ký kết hợp đồng BOT Dự án Nhà máy Nhiệt điện Nam Định I công suất 1.200MW",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQzk0eXFiYnNVdi05V3VhZi1LQ0lmeGZNSy1oMzMzT3lEc0htN2EyN0xkV2VDSURPY1hFRlBxN0U2eGtDTzFxUEdkNkFJaW9jRXRRcG5yVEYtaDZubjJJajdxaEUwQnpYc1JZT3V6bEc4WUJOV3hDbzVqOXBEM3B1djdWWFNfMUZvLUYwQVd5VmF6dEE4ekc0VWM5bHNoMFdTWHZXX2ZzeUxvUUVfVFJid1NHMFNENUZhRTFaTTRyU0Y4ajlsZ29CWjNwelNoRzJKYXc?oc=5",
-   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
-   "group": "EVN",
-   "topic": "Dự án",
-   "date": "2026-11-12T13:53:00+00:00"
   }
  ]
 }
