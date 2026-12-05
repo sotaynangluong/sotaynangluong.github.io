@@ -1,8 +1,18 @@
 {
- "updated": "2026-12-05T08:39:23.973258+00:00",
+ "updated": "2026-12-05T19:02:20.765975+00:00",
  "count": 300,
  "errors": [],
  "items": [
+  {
+   "title": "Thông tuyến hầm đầu tiên Dự án Thủy điện tích năng Bác Ái",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbVJYM0VVckoxcktHa1pvbVhPRVdQUDYzR19SelhZMklkSkhiWlZjREU5QXNiSnRZbkgwU2FwMlIxZTMxWmdZMm1VN0dxeTc5VEpBMFhaTnVpR0JNQlRxbzBHTkRmd0tTazNnbWZybmtidlIzS2FrSXVFV3ZmZjRvcHdQa3NmVmdVZlVGT193TmpjMFFzT3FRamdmdEFmOFEzWmg1Q05pb0JXZw?oc=5",
+   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
+   "group": "EVN",
+   "topic": "Dự án",
+   "date": "2026-12-05T08:49:00+00:00",
+   "enriched": true,
+   "url": "https://www.evn.com.vn/d/vi-VN/news/Thong-tuyen-ham-dau-tien-Du-an-Thuy-dien-tich-nang-Bac-Ai-60-13-510553"
+  },
   {
    "title": "Bộ trưởng Bộ Công Thương Lê Mạnh Hùng kiểm tra công tác vận hành tại Nhà máy Nhiệt điện Thái Bình 1",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZjNtQ0V5aUpueE8zdkJ0UlU5Yko5VldUM1JrNGFJclhfOFZCdTBVbnpRRG1kbXpFZW04ZV91bGVld3h3NGh5Z3ctNEZMVzUxT1g0N3pxZncxODlSeC10aTBISDJIV1lpSHBFSFFYek50RFlJMG1DbmRzcUpqU2lpXzVDZ0VGLTJvMmZCSDNLWFlIdU9wRGExQjNodFU3UzMwRUZBTmF1YldHa3dtNTlVOElNdTdldEFJY0E3WlBTX3U5N1EtcVNpSjJKRVA5NHhWNkE1eW5lTmNyYmFtWHVWOWZR?oc=5",
@@ -2885,16 +2895,6 @@
    "group": "EVNNPT",
    "topic": "Vận hành",
    "date": "2026-11-14T08:00:00+00:00"
-  },
-  {
-   "title": "Trường Đại học Điện lực kỷ niệm 60 năm truyền thống",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN2NBMWhORFlRTkNqc3FqRHFPQngyQldzYXBxQzF4aE1vYV9qNzNBcmtIeTU1WGxBdk9PTi1tN0Z2bmZoWHgwUjBaWm1PZk0yYVZETlRSQmZjSkNuZ3ZmZ1pjRERKSnpyRGlYRG1CUkx5S1hwaC1oZnZNcUh5TjBkdnlhRUJydUFqRjR5MnVwR3ZzRGRia0pFa25WZ0thZzNKN3hGZGFsaGdxcVRrOXhxVlYwY1NNOEZNTHc?oc=5",
-   "source": "moit.gov.vn",
-   "group": "Bộ Công Thương",
-   "topic": "Khác",
-   "date": "2026-11-14T05:59:51+00:00",
-   "enriched": true,
-   "url": "https://moit.gov.vn/tin-tuc/60-nam-truong-dai-hoc-dien-luc-va-su-menh-dao-tao-nhan-luc-cho-chuyen-dich-nang-luong.html"
   }
  ]
 }
