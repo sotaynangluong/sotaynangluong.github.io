@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-05T19:02:20.765975+00:00",
+ "updated": "2026-12-06T08:25:27.756020+00:00",
  "count": 300,
- "errors": [],
+ "errors": [
+  "Bộ Công Thương: HTTP Error 503: Service Unavailable",
+  "Chính phủ: HTTP Error 503: Service Unavailable",
+  "Bộ Tài chính: HTTP Error 503: Service Unavailable",
+  "EVN: HTTP Error 503: Service Unavailable",
+  "NSMO: HTTP Error 503: Service Unavailable",
+  "EVNNPT: HTTP Error 503: Service Unavailable"
+ ],
  "items": [
   {
    "title": "Thông tuyến hầm đầu tiên Dự án Thủy điện tích năng Bác Ái",
