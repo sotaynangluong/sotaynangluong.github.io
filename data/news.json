@@ -1,8 +1,48 @@
 {
- "updated": "2026-12-07T09:17:05.805514+00:00",
+ "updated": "2026-12-08T00:17:48.613430+00:00",
  "count": 300,
  "errors": [],
  "items": [
+  {
+   "title": "Xử lý thiếu niên điều khiển xe máy điện bằng một bánh trên đường Tôn Đức Thắng",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQXMyRExOU1pvYV85cExYS183c0xZMDZLWEVjVXpPbm10ZFdfcW1OMTB1LVNIVVQyTVpZTm92NGo2a2JzSkNlc0ZFUjQ3dS1QUTZSbXdVdnpPdk53UEdRYy1aOERDTDJwazljRnBTNTFqQWpRODlFUVB5RDlENXBhd3RWb2hLVUZvNVFjbkk0SlBoY1dZa25LUks5Z2pVdGtvVk50V0RJR2xMa2NxeGNkRUtJMW56VEVMTkp5elpSRUNXQXVGS0E?oc=5",
+   "source": "tphcm.chinhphu.vn",
+   "group": "Chính phủ",
+   "topic": "Khác",
+   "date": "2026-12-07T10:32:00+00:00",
+   "enriched": true,
+   "url": "https://tphcm.chinhphu.vn/xu-ly-thieu-nien-dieu-khien-xe-may-dien-bang-mot-banh-tren-duong-ton-duc-thang-101261207172459359.htm"
+  },
+  {
+   "title": "Báo sự cố điện nhanh chóng với ứng dụng EVN CSKH",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbGl3UWlOc0FoaGZSYTN2NlJlb2VfaU43MU1mbWl4cXRxSXNmT0lycjU3Z0djaDZZV3hNTS1xN3BEd0NISmZTWlpuNEd4M182M0NCbjc5Skx2bW5sRWoyZlYwRllDODBNSXZzNW91blM2UmwtOFVjNUlHWVlsX1Rab1BhUkNlRlk3eGZuc04tbnhTajdnaDJzX0F2TjJjUEJl?oc=5",
+   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
+   "group": "EVN",
+   "topic": "Khác",
+   "date": "2026-12-07T10:31:00+00:00",
+   "enriched": true,
+   "url": "https://www.evn.com.vn/d/vi-VN/news/Bao-su-co-dien-nhanh-chong-voi-ung-dung-EVN-CSKH-60-3563-510548"
+  },
+  {
+   "title": "Công ty Điện lực Lai Châu đạt Giải thưởng Hiệu quả năng lượng năm 2026",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORlFlRkFEd3prSkNLY0twMkJZRDNYS2NDZHg1N19iUXNWdXpGNnhnMWxOLUVfbVNyR09oa2c3QXFheXlmd3hZem5CNDVGV0FZMF9xckdaXzdPNmpqVnJ6SG1ZaG1jRHlBbVRUaEVHbjRZMWVhOWJheUllemhNeXpMdXYtcUkzYWNVYlBjWWlYOEpQNnhKQmotVXZPQzZTWHNOOWNhQlRTTWdEdWlmNzZ0aDFDdkl3dVhFTnVjMQ?oc=5",
+   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
+   "group": "EVN",
+   "topic": "Khác",
+   "date": "2026-12-07T10:00:00+00:00",
+   "enriched": true,
+   "url": "https://www.evn.com.vn/d/vi-VN/news/Cong-ty-Dien-luc-Lai-Chau-dat-Giai-thuong-Hieu-qua-nang-luong-nam-2026-60-653-510585"
+  },
+  {
+   "title": "EVNGENCO2 công bố Quyết định điều động, bổ nhiệm Giám đốc Công ty Nhiệt điện Cần Thơ",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMXk3UXZvOHNHamt4NV9CYkYtNk1ZQzFCV2NBLXNVal9mbzZMMnRjdWIydENkVVItWWFSMFlCSzY0VGYxZUcySnNEY1V3WVY3ZGpQdGl6NXpxbzdUdGNEUUVyc1hlS0swek92LVB2WUkzLU9faWRyYWpDY24xV2xmb3dtLWJ1VFBINVFXbFVkdkJ0OFotNktNWDhyanpjODFUX0FudTV5M3JPRS1mQTNXaklleW1FTjJ4d0wyTkRSTXc5ZmcyeDQw?oc=5",
+   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
+   "group": "EVN",
+   "topic": "Chính sách",
+   "date": "2026-12-07T09:53:00+00:00",
+   "enriched": true,
+   "url": "https://evn.com.vn/d/vi-VN/news/EVNGENCO2-cong-bo-Quyet-dinh-dieu-dong-bo-nhiem-Giam-doc-Cong-ty-Nhiet-dien-Can-Tho-60-12-510584"
+  },
   {
    "title": "CỔNG THÔNG TIN ĐIỆN TỬ BỘ TÀI CHÍNH",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcC02Zjl4aUlQV3lQV1dqQzNicTZxaHBKbEw2Q0w1VlU2cHZmTEgyRGNjTHlaaUphN1RobVJFSGhjNHpoanIzOE1nZlhlYTJGdzFBZjVGSHNtU0dXUDlXWXB5clpwd2F6amhWTFNMV2dpWEYwQ3VITmF5RHkwdGxBd2hjS3NyTnJFLXVtTjI4S0ZuZTMzLURldHlVWXAyWGdNeVJrQWdyV29kTVV2b3QwYzV2Mi03Q2Fqb2s5YWRCTWhKNjRlTDBNYzJDcjJwNDI4WUp3ZmZ2cV9MbG1mSnkwNGxn?oc=5",
@@ -12,6 +52,26 @@
    "date": "2026-12-07T08:39:20+00:00",
    "enriched": true,
    "url": "https://mof.gov.vn/cong-nghe-thong-tin-va-chuyen-doi-so/tin-tuc-su-kien-3/co-hoi-chuyen-loi-the-cong-nghe-thanh-nang-luc-tang-truong-moi-trong-asean"
+  },
+  {
+   "title": "​Miễn thuế với hàng nhập khẩu qua nền tảng thương mại điện tử dưới 1 triệu đồng",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMm95ZkRKQTVRSFZFSnVRYUEzck94b1JmUmdydEVxLTFHR29uaFd0MjBuTE9OaWZpV1Vka0hfUzNmZWtEOVd4b2ZjTkZGa3hIU0xmUmFkQ3QweXBOaWlQNFRjRjYzYldOd3hsRkMtTkRnUHljbG5PbG1waDdVbzlMQlo4X2Fvamw5UGZ6ZUctU3lVNmdYR2F6OGJWR0FCQUs0bmdpMndWaGw5MktJdlh1MU1KNXowbFhHR2JEdnhR?oc=5",
+   "source": "media.chinhphu.vn",
+   "group": "Chính phủ",
+   "topic": "Khác",
+   "date": "2026-12-07T08:24:00+00:00",
+   "enriched": true,
+   "url": "https://media.chinhphu.vn/video/amien-thue-voi-hang-nhap-khau-qua-nen-tang-thuong-mai-dien-tu-duoi-1-trieu-dong-27701.htm"
+  },
+  {
+   "title": "EVNNPT được chấp thuận làm nhà đầu tư đường dây 500kV Tây Hà Nội – Vĩnh Yên",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOandkamlzTHoza2V5QmNaUy1sV2N2UWRrYU5HZjV2TmR6NjM5aUtmM1NUelRPWm1SZS1fZlB2TnlIWm5aSFNualVtNDk4cXVSQlRjMkNmM2dfdGVfM1FOdmNZeklTX2luUXJIaUUtUExDV29XRHhobVYycC1GQVdnSzRLdXNXT1dxOXJQbVVmZGV5djVqOTBiMFRVT0hleDZSdjRnM3VTQ1RlTnhRWUlFNTIwajhUaW1pdWVWSHVNOA?oc=5",
+   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
+   "group": "EVN",
+   "topic": "Dự án",
+   "date": "2026-12-07T08:05:00+00:00",
+   "enriched": true,
+   "url": "https://www.evn.com.vn/d/vi-VN/news/EVNNPT-duoc-chap-thuan-lam-nha-dau-tu-duong-day-500kV-Tay-Ha-Noi-Vinh-Yen-60-13-510579"
   },
   {
    "title": "Phê duyệt khung giá phát điện năm 2026 đối với loại hình nhà máy nhiệt điện than",
@@ -24,6 +84,26 @@
    "url": "https://www.evn.com.vn/d/vi-VN/news/Phe-duyet-khung-gia-phat-dien-nam-2026-doi-voi-loai-hinh-nha-may-nhiet-dien-than-60-2025-510568"
   },
   {
+   "title": "Đoàn công tác của Lãnh đạo EVNNPT đến thăm và làm việc tại Truyền tải điện Cần Thơ",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUXNyU3JiQ3Fmdlo1dGZkQ1d5UWhSVnZUY0k0VTc4SjZKVHF4MVAteEdvRmdBOUtJbWM0M1dIZmZVQzkyNUJ3X2pMZkxLOGlZQnFqVnlKQl83NDNMMlZnTVF4S2w3Z3dmWUFfT1VwOHd0djNGUkN5SFpINGZrNFpoak9DUDZpU0dLcFhLN0xYVHNUQXA2V3NhbGFxRnZRV2lXTTZFeC1OVzdJTmxSZjVyb3FBanlOY1FONXNWcDM0VmxYMHEyajFnNlNOZw?oc=5",
+   "source": "npt.com.vn",
+   "group": "EVNNPT",
+   "topic": "Khác",
+   "date": "2026-12-07T07:00:00+00:00",
+   "enriched": true,
+   "url": "https://www.npt.com.vn/d6/vi-VN/news/Doan-cong-tac-cua-Lanh-dao-EVNNPT-den-tham-va-lam-viec-tai-Truyen-tai-dien-Can-Tho-6-191-12890"
+  },
+  {
+   "title": "PTC3 - Thông báo đấu giá tài sản thanh lý năm 2026",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONXI3Ri12VE5VZWFITVVkQnVoVDhaSG1kVVJYNnBNRUs1TzdjYVZHOUxmdEtPbWk5VWdqV0hGVDhwLUFFOFU0dEh4cEVTbHo3b3ZRcFJvazhJa2lkaUI2Ym5GZ0lyWklSQ2ZEa1lxSWliZWg3RkxQV3NpZTY3Z1FpM3pNMXdhNXhfR09KdzF6N2tJa1V2ak5EdzJiQ3hodw?oc=5",
+   "source": "npt.com.vn",
+   "group": "EVNNPT",
+   "topic": "Khác",
+   "date": "2026-12-07T06:55:00+00:00",
+   "enriched": true,
+   "url": "https://www.npt.com.vn/d6/vi-VN/news/PTC3-Thong-bao-dau-gia-tai-san-thanh-ly-nam-2026-6-191-12886"
+  },
+  {
    "title": "Thương mại điện tử Việt Nam hướng tới tăng trưởng bền vững",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT1Y1Q20xOXZFZmIyN3VwRHF5T2Z5NXAtQWFJREZweHdDdE05RkpSTjJjRC1LSzMxZGtXSnJueGhKaS00N0FXTGo3TmpsX3RCb09la2xKa200RUZ4QmFrWXYxZ21KbEFRRExWRXNDcnFZTzhpanNKa3g3cHhpYnBwQWdyZDZnZmpUdXJRcTh3eThqSzdHeDNEUDhPdEV3akE4ZHlfbWZn?oc=5",
    "source": "moit.gov.vn",
@@ -32,6 +112,26 @@
    "date": "2026-12-07T05:06:54+00:00",
    "enriched": true,
    "url": "https://moit.gov.vn/tin-tuc/thuong-mai-dien-tu-viet-nam-chuyen-minh-huong-toi-tang-truong-ben-vung.html"
+  },
+  {
+   "title": "EVN bồi dưỡng nghiệp vụ quản lý, vận hành công trình thủy tại các nhà máy nhiệt điện",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbURiendhSWFpTGpfaXZKX1Qxd1BCT0E1RndiY2JOSXZoblB6UnRIb2ZqVEVQWWR0TnI2MHZhMk5vRGNTN3lLR0N6NjdyaHNna1YxNzFWV2ZqY2lRZWJHUWVtVVI1d0V6QlBwNmMtM3Vscm1RVUJQT1VVVlZCZ1c1OEZGVXR1VmttZXhaOVhDTktfUkJlY3VmS01LNkdxLXZRZjRmUUNXTmlRVDJkNjdsMG1QNUZPcjZYczFYVHI5dlFGdFhMcWRJbDJVc00?oc=5",
+   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
+   "group": "EVN",
+   "topic": "Dự án",
+   "date": "2026-12-07T04:20:00+00:00",
+   "enriched": true,
+   "url": "https://www.evn.com.vn/d/vi-VN/news/EVN-boi-duong-nghiep-vu-quan-ly-van-hanh-cong-trinh-thuy-tai-cac-nha-may-nhiet-dien-60-12-510576"
+  },
+  {
+   "title": "Điện lực Gia Lâm và Điện lực Sóc Sơn vô địch Giải bóng đá truyền thống EVNHANOI năm 2026",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOFNQbVRsd1BEaFhpOXU5RVotb25Eb04zVWlhWHBaME5kNTJhZElfa3hCS2lscmhyWXpvUEg1cXpaOURQYkliTFNaZlRBMTA0NkhJTng5MjNLb2dZVG5zemg4SzktWEdmZkhJVEUySlJpV01jSEdOdndOck5XRmFWSHVJdHJHTVctWWlPQmEyc0U3bXJZUjdWZVlxMXg1a2Q2QnE4REhxZkxOaWpXRlRWNWtaLVkxWkdpMWVZY3UtNkhGa2E3emNjbWxBSGItbFBqel9hOUdR?oc=5",
+   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
+   "group": "EVN",
+   "topic": "Khác",
+   "date": "2026-12-07T03:27:00+00:00",
+   "enriched": true,
+   "url": "https://www.evn.com.vn/d/vi-VN/news/Dien-luc-Gia-Lam-va-Dien-luc-Soc-Son-vo-dich-Giai-bong-da-truyen-thong-EVNHANOI-nam-2026-60-2005-510574"
   },
   {
    "title": "Thông tin chung về vận hành hệ thống điện Quốc gia ngày 06/12/2026",
@@ -52,6 +152,36 @@
    "date": "2026-12-07T03:13:00+00:00",
    "enriched": true,
    "url": "https://www.evn.com.vn/d/vi-VN/news/EVNCPC-danh-455-ty-dong-ho-tro-xay-dung-65-can-nha-tinh-nghia-nam-2027-60-2024-510571"
+  },
+  {
+   "title": "Điện Biên: Bản Huổi Nhả có điện lưới quốc gia",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZkhPYU1KY2puZS1ZM1l2UGpIWDFqZzh0U3RsSS1VclN0OVFhakNuT0lwMFNTb2NQU3ZYTURTZ1BQWHd0U3h4QnRJSnZfZkVtcHdJWWdaRUdoTnJ0WFpITlRHTTdqTDlEVzJkMXZ6SXNnVGxXdG5yZ3BtcHlQbXVUcUhTREtiRTVOZGJqTHZDb0xTNVM2dWFra3g1RQ?oc=5",
+   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
+   "group": "EVN",
+   "topic": "Khác",
+   "date": "2026-12-07T03:04:00+00:00",
+   "enriched": true,
+   "url": "https://www.evn.com.vn/d/vi-VN/news/Dien-Bien-Ban-Huoi-Nha-co-dien-luoi-quoc-gia-60-3557-510570"
+  },
+  {
+   "title": "Đóng điện đường dây 500kV Đức Hòa – Chơn Thành, tăng năng lực truyền tải điện phía Nam",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcDIyVzduOF8yWjM2WnY4V1J5elNxWlQyWkhmU2ZGYjh4dHZKb09abUxzRTVWRWZ3YmlRRi1hS2pCRUI1dE4yeVdKU292VXo2RnBTLTlUaS1TR2hyUFZlckgzeHl4ckppQ2hOZzVJTl9ycDU3azdZOGJQY3hRbUtiNWk0bjVVYVl6Uk45dEp0RDlZVWl0TG5rbGdQNmR3NGoyZ2ZMQmFZd25oel9SY2t6TUJjZTBUanVaZUszdFRvM2Rjb0FsZXVvM2FCZ3o?oc=5",
+   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
+   "group": "EVN",
+   "topic": "Dự án",
+   "date": "2026-12-07T02:45:00+00:00",
+   "enriched": true,
+   "url": "https://www.evn.com.vn/d/vi-VN/news/Dong-dien-duong-day-500kV-Duc-Hoa-Chon-Thanh-tang-nang-luc-truyen-tai-dien-phia-Nam-60-13-510567"
+  },
+  {
+   "title": "Hướng dẫn số 30-HD/VPTW về mức chi tiền thưởng kèm theo các hình thức khen thưởng đối với tổ chức đảng và đảng viên",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbkNVUGEtZU9fTjNJWGxxTHE3Q29NUERfeWNRWFJxT29BZ3k3WTFvd0Q2TDBNalZaaUpIYXZfUGZiWGxKQ1RIOTgyWjJNSzVxWGxMWmtlOEkybW9FSFR3Z2M5UDZSZ2h3TlRMVVZfU1JtNWkwUU5YX3JLaDZJdnkya3VuRlJvcVhLMVNXRDhFaFNiQkh4X2xYZkhjdHRDd1BRY3VWaTFLXzg4bFFPbnREcUpWV25TNnp1QUJvM0tpMFd0c1FHb2dsZDFybHd2WkVqalFZeHFVMlhlVFVEWGYwUHZVMTlFMUhoNDJHeTJWTFdSczVZRFpV?oc=5",
+   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
+   "group": "EVN",
+   "topic": "Khác",
+   "date": "2026-12-07T02:42:00+00:00",
+   "enriched": true,
+   "url": "https://www.evn.com.vn/d/vi-VN/news/Huong-dan-so-30-HDVPTW-ve-muc-chi-tien-thuong-kem-theo-cac-hinh-thuc-khen-thuong-doi-voi-to-chuc-dang-va-dang-vien-60-183-510566"
   },
   {
    "title": "Hà Nội chấp thuận EVNNPT là nhà đầu tư Dự án đường dây 500kV Tây Hà Nội - Vĩnh Yên",
@@ -403,6 +533,14 @@
    "url": "https://www.npt.com.vn/d6/vi-VN/news/Huynh-Phan-Kim-Ngau-Hon-20-lan-hien-mau-tinh-nguyen-Mot-tam-long-nhan-ai-cua-nguoi-tho-truyen-tai-dien-6-191-12833"
   },
   {
+   "title": "Nhiệt điện Bà Rịa hỗ trợ 30 triệu đồng sửa chữa nhà ở cho hộ gia đình khó khăn",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV2ktUGR0TjR2NGpDeE1UOUwzcVcxdUZpemN0cEV1dlhORHZPcXk3RHpKZW91ZUVTSGhWcko5SkVZUnljdDdoMU1ENy0tY3RUa0FKZWlXM1BwblZNWGJFVUVDYVFQanc4Ml9hYktjUlpqWGgwbmJ2YjNSY2FFcnl5VzFKdzVZenY2ZzFCOUdNUEsyNld4N2pFN0ZvSllVd3ZVMkVNMnY5QUwwWnp1dmFUNGRXUXZUX2w5bkI0X0lPYWl3ZjNZV0tqVA?oc=5",
+   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
+   "group": "EVN",
+   "topic": "Khác",
+   "date": "2026-12-03T08:52:00+00:00"
+  },
+  {
    "title": "EVNHCMC triển khai nhiều hoạt động trong Tháng Tri ân khách hàng 2026",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUUthSFpJX3VFejVWLWhYTDA5TjMwM3U2RFlrVHhjTy14YTl1QVczT3NMUmZiaHVZOHItcmpHUUdyX0dSWjl5NDE3SU1zSVFyVU5ZVDd5TXNjM25UU0JGN3A3WXFWLWducnJ6QVpTSlpfZjh0SWRpdGJpY3V1aDA4QmVUeU1IY0Z5d1F4SkdzWkhSZkMyZkxISXJHTmJJTERud2hUX1NnazBLSmNYYVV6eDF0ZUhDUDBoMTZIXw?oc=5",
    "source": "Tập đoàn Điện lực Việt Nam (EVN)",
@@ -453,6 +591,30 @@
    "url": "https://www.evn.com.vn/cd/vi-VN/chuyen-de/EVN-trien-khai-Thang-tri-an-khach-hang-2026-62-205"
   },
   {
+   "title": "Ban Nữ công PC Gia Lai phát động nuôi heo đất gây quỹ tương trợ",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQm0xazJFa2ZaTi13eXE4WkNSX2hZcUx4UHlIejFPNjJfQklWdHhkbG9GdWI1MzJ0TEN2QlJBMXNaS01HY2cwR3Y1cS1UWE0za0E3MW5xalp5XzZUOHdVQ2dqVmVlU1RwdlRUTHpDREVpRzA5N0h6THFCMFVXdkMzV1JDZi1pYkU4bzNrd1o5QXFERDFCZm5qUV9SVFA0dS1Md2lYNU51OXhQUC0xMjVtVUd1NHc?oc=5",
+   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
+   "group": "EVN",
+   "topic": "Khác",
+   "date": "2026-12-03T07:34:00+00:00"
+  },
+  {
+   "title": "Thanh Hóa lan tỏa giải pháp tiết kiệm năng lượng tới cộng đồng",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPekZzdVVkV3BCbHM4eFNhelN3RXlzV0xmdWdNZ1hpZ3doekdpM0NWQzJNa0pFeENmU05zOGFCY285NGJDaC1LWFBTR01LNHo0TWpJNEFRUXlQZy05Y2FDQVVoN2R3ejJEUzRDQ2lBT0NxWFhmYWZIR0ZHQ3BWWnZZb2xrT0VjOUJvWHJTSW4wNzlMQk1xWUxyNHZsNlBTZlFaWXljeWp1R3JDMW85MnM5SW9B?oc=5",
+   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
+   "group": "EVN",
+   "topic": "Khác",
+   "date": "2026-12-03T06:57:00+00:00"
+  },
+  {
+   "title": "Tỉnh Quảng Trị yêu cầu hoàn thành bàn giao mặt bằng đường vào Trung tâm Điện lực Quảng Trạch trước 20/12/2026",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWG9qSmJjd1J1Ny1DaTh5VjJLWm1rV0lMVWpkZF8yYXhoOWJURHR0a05NUms2MFoyXzExc3JCbkhWUU0yVnNwRzY0TDdLY0JWamJ6QTBYQzFVR291OEJpUHNNQ1ZZTlJPdlZfWk9jY1I2aTMxMElxS281S0thRFRiWkEzTEU5OUpBN1hCOWJjaW5UdlFYU2RyR1FiRFkxZFI0Q2JZb0lUSFdRRWk5eTJsUTQwbHctSVNzdlFiY1hTaVdBSE9reFRZNmdYWFZ4MEhnNjRORWg0NzE3RW4td2syNWVYYWpKbGxNV1o0Uw?oc=5",
+   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
+   "group": "EVN",
+   "topic": "Khác",
+   "date": "2026-12-03T03:33:00+00:00"
+  },
+  {
    "title": "Thông tin chung về vận hành hệ thống điện Quốc gia ngày 02/12/2026",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS3ktaVUzY3hMU0Rac1l1WjRPMnd2TnZsZjNuWUN3MmdIUlRDNVJHM2dJV0hvVXROZ2JmMkRLRllVRmx6OExHYTVxV1lYclBtRHVYQ0phSEpOUDlsMVZLdGlMZFk2WndUTWRTY1lFSkQwZlJNT05uOXZRdHhMc0Z3d2NPLWtsaVo5RzIzdGJ3c05BeDhsY0k0eldoNU9nalBFRWgzY0RLZGNvcDU0Vlk1Um5UMlBMQQ?oc=5",
    "source": "Tập đoàn Điện lực Việt Nam (EVN)",
@@ -482,6 +644,14 @@
    "url": "https://www.evn.com.vn/d/vi-VN/news/EVNHANOI-quang-ba-dich-vu-dien-truc-tuyen-tai-Trien-lam-ung-dung-cong-nghe-va-thuong-mai-dien-tu-nganh-Cong-Thuong-60-3557-510515"
   },
   {
+   "title": "EVNGENCO2 công bố các quyết định về công tác cán bộ tại Thủy điện Trung Sơn",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVm9XR3JrRGNiTGZPXzBhQTR4ak5pSE1LZy1BcWZfZ3RWUVRvbjFHTGVxU0FVbE8tVWFZMVlZbEVzdDV5Umo4WXBGM05fUnZvWGZUTS1md0htdWkyRDlKamFoeklFdS1XeXlYWWUxYTVpR0tYdWtocWJkeUdfYTdJWjliWjVQLWtFNURtaHBhRXpKdGhZRXdfMTVOOWJYRVh4SFVnYTRKcVJZSzZrUGp0NHUySjFFeEk3QWxzTEFsUTdCUQ?oc=5",
+   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
+   "group": "EVN",
+   "topic": "Chính sách",
+   "date": "2026-12-03T02:28:00+00:00"
+  },
+  {
    "title": "EVN hoàn thiện thủ tục đưa bến cảng chuyên dùng Quảng Trạch vào khai thác chính thức",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYmtSbjk5R2tMRHA0b2lCOVVkT2tReWdPT2V3UXlKUkhfUVl0amhQT1hteld6NVVwMmRuRkpaR3N1U1ZFcUNBZFpuOHk3dEVfb2l3ZFVQMkN1T2prUUt3WVhDdVo1dTRDYThhZ2VReU5mbHVJVjZFOUJWRUxBVGdzQl9KcHJLMlNpYUlua1pOWk9sTEhYRHB2QWUxRC0wMndPZVRuTndnbGwwbEhCWDFYcjFqaUd1ZmEtazZXNW81MnE5UE5iMFM2Uw?oc=5",
    "source": "Tập đoàn Điện lực Việt Nam (EVN)",
@@ -490,6 +660,14 @@
    "date": "2026-12-03T02:21:00+00:00",
    "enriched": true,
    "url": "https://evn.com.vn/d/vi-VN/news/EVN-hoan-thien-thu-tuc-dua-ben-cang-chuyen-dung-Quang-Trach-vao-khai-thac-chinh-thuc-60-13-510513"
+  },
+  {
+   "title": "Hà Nội chú trọng phát triển nguồn điện mặt trời",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUI2X0Z1dFNzRU5kU1E3Q0d0eUI4d2RwbWtESmVCdDNTSEZQVm1zSVAxZWlFUmg4TUcxdnJCVm5NRGI2TmJiYWlJT0dBZmFrVTRLVF90a1lFemYyWEpPN0FOY3dEZzFQS094eXRRN2RtaWxaWjItR3ZfeFcydDNIbGFlV3ZCQlZ1dHdydDhsNnZ5Z0dpZ1BCbElHRGs?oc=5",
+   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
+   "group": "EVN",
+   "topic": "NLTT – Lưu trữ",
+   "date": "2026-12-03T01:40:00+00:00"
   },
   {
    "title": "Ngành điện miền Bắc Đẩy mạnh chuyển đổi số phục vụ khách hàng 24/7",
@@ -560,6 +738,14 @@
    "date": "2026-12-02T07:54:00+00:00",
    "enriched": true,
    "url": "https://www.evn.com.vn/d/vi-VN/news/2-doanh-nghiep-EVN-doat-Giai-thuong-Cong-nghiep-Thuong-mai-Dich-vu-Viet-Nam-nam-2026-60-12-510508"
+  },
+  {
+   "title": "TP. Hồ Chí Minh tính đường dài cho điện xanh và lưới điện thông minh",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaXJSdDFvRFg1QUttWGh5d0prdW9adHVkaVI5cF9UcXFydF9JNm10a3ZDMmhIMTVnbXp5Y25tN0pyMmJqREswdFRXZlRRRzI4dTFMV0ZNQUtERVI3Vmd5N3lRRmYxaGZLUWl4SEJDTzVoTlZ5b0pxX3NCdkZ0Vy1tZzk5YTFvdndsVVdzQmtkRklxczhZUUMyWURqcGdfeFN5MDA5Y09NYWdVYjBWLXlYNnZkNmFnS00?oc=5",
+   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
+   "group": "EVN",
+   "topic": "Vận hành",
+   "date": "2026-12-02T07:10:00+00:00"
   },
   {
    "title": "Hà Nội quy định mỗi cán bộ, công chức, viên chức có một hồ sơ điện tử",
@@ -846,6 +1032,14 @@
    "date": "2026-12-01T01:56:00+00:00",
    "enriched": true,
    "url": "https://www.evn.com.vn/d/vi-VN/news/Tram-bien-ap-220kV-Yen-Dung-dong-dien-dung-tien-do-60-13-510487"
+  },
+  {
+   "title": "Khánh Hòa tìm hướng phát triển điện mặt trời kết hợp nông nghiệp",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaERkZDd4UjVoSWxtdTlZbkROdElOQ3BsZmV2OGxnQWQ1ZkYzZGE2c0kzVXlnY2YxclZPZ000ZHJOdFRFdGRqVUV4VldtYTA2YTRvYmxxQkQtNko5dUJOZDJaMDdnWl8xS3JlelhnNjF6NTZrV3BYd2NCSmFGaU9tR0g4NkFxbnhOYVpVdExMenMwLTFTOU9WNVh3UVBaX1NLMjVCSnY5QjBfYngxTzJhZkVsaw?oc=5",
+   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
+   "group": "EVN",
+   "topic": "NLTT – Lưu trữ",
+   "date": "2026-12-01T01:21:00+00:00"
   },
   {
    "title": "Bộ Công Thương quy định về thời giờ làm việc, nghỉ ngơi đối với người lao động thường trực 24/24 giờ trong lĩnh vực điện lực",
@@ -1304,6 +1498,14 @@
    "url": "https://evn.com.vn/d/vi-VN/news/Tap-trung-dau-tu-luoi-dien-phuc-vu-tang-truong-kinh-te-tai-Bac-Ninh-60-13-510462"
   },
   {
+   "title": "PC Quảng Ngãi đẩy mạnh cung cấp dịch vụ điện trên nền tảng VNeID",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY09FRmhfWUM4OU5GN01EdXBaY09sUGNyeDAzTWlseHN3WldRQVZ4UVo2Rzl1MFZKU3llWjRvZGRTWDAtTUtkU2JJVTJ3a1FOOWNjYnByOTAtTlpCNi1tc25KTDJaOVJFek9aaklCelNfN2E4ZE9hdmliN1dVWGNZaURsX3ZpdC1HWFpGZFNNVEJlc2xpRi1HZGdLeC1KRGtNQ1VEV2Y0SFNCck1NVHREeUpiN2kxZw?oc=5",
+   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
+   "group": "EVN",
+   "topic": "Khác",
+   "date": "2026-11-27T08:00:00+00:00"
+  },
+  {
    "title": "Ban hành Đề án thúc đẩy hợp tác quốc tế nhằm huy động nguồn lực cho phát triển ngành công nghiệp bán dẫn, điện tử Việt Nam đến năm 2030",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55MHJjdXZFUWpvekVoYWZwLUFHVTlfNEhZU2NscXFQbExWSzJOMS1Vd3c5cGJpelFfYVNCMnRvajZDaVAzSXQ4azVySDdkeDZHT1RsX2ZjWWdOZw?oc=5",
    "source": "Cổng Thông tin điện tử Chính phủ",
@@ -1466,6 +1668,22 @@
    "date": "2026-11-26T08:00:00+00:00"
   },
   {
+   "title": "28 học sinh Trường IGC Bến Tre trải nghiệm thực tế tại Công ty Điện lực Vĩnh Long",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY1UyVEdSTXIwZHFmRVE1TVYteXNLVjhZQ0lqTHIwWE9ENkdJbUtFdnFyVkplV0pCaHVza3NybzlNNnlxNUVPaGpsd21BQVlkZEdDNWh3WXJHM1dWWFNPQ0xPTVp4dEpWaWJta25KMXlyUnkxaDA0VTBBTzFxVWFLZXRSYU5DSi1pdGk4MllXMGZBLWRjMGpyT3o5OEtWRW41WGxLRUZfa2FuNXVWR09FRkVFdHFsQjZSTUs4WjN5ZE1EenBuNUhpc2ZXVQ?oc=5",
+   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
+   "group": "EVN",
+   "topic": "Khác",
+   "date": "2026-11-26T08:00:00+00:00"
+  },
+  {
+   "title": "Doanh nghiệp công nghiệp tìm lời giải cho bài toán năng lượng xanh",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbkdVTkFKTkljSDZJQ3Rsc1R6cGQ4YjBKUWVaaW43TGFOUWhJV0l2cEQ3VVF5Q2dmZmY5VVBWekVlaWxiaXNETEVJelZNX1ZRRFlHUDA0TE8xZzFzUDhrT0JEcmNXXzZiV05mZnQySlNMWG5CWkR2SGlRMHNoTVVfSGVFRUcwSkt3SGh6eWdfOHlRbUtnVnpyMFpta1ZpcUxhUHBVeUoxN01Ka1Y1WVBsaDlsM2pWSzg?oc=5",
+   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
+   "group": "EVN",
+   "topic": "Khác",
+   "date": "2026-11-26T08:00:00+00:00"
+  },
+  {
    "title": "EVN tổ chức Hội thảo nâng cao hiệu quả áp dụng CBM và triển khai RCM đối với thiết bị lưới điện",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVkFWMmxsRnNLbmtYMm5nZ2tCSTNOYUt4LUwtZHpuYjdoQzhHUEU3V1dqTkIzTW5JTkZTdkZ0bFdhMUVvUVczcDRiOFUwSVlSaFd1WFR5N2FoVzNEWXZFV2ltRkR5bS1jQjRMWWNmdTM1MEdISk5BOHpNd0d5QTVVaFRORkZzV2hUa1JZc1ZRUDQxVU9BOU9hSnRvZ3VVV3A3SjdMeXJkdm9Rd1R5eXZUNkltMGdhb1JMdlo5S3E4dVFWU1o2c0N2VVoxU1p3NkpyM1BUMjhIb3dWZlhE?oc=5",
    "source": "Tập đoàn Điện lực Việt Nam (EVN)",
@@ -1584,6 +1802,14 @@
    "date": "2026-11-25T10:00:00+00:00",
    "enriched": true,
    "url": "https://www.npt.com.vn/d6/vi-VN/news/Trien-khai-thi-cong-Du-an-lap-dat-2-ngan-lo-110kV-tai-TBA-220kV-Can-Duoc-6-191-12851"
+  },
+  {
+   "title": "Thủy điện An Khê – Ka Nak tọa đàm về bình đẳng giới trong lao động",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWktuWDJReThtVjVUOGFVWXFnVEpnXy1jZFNPRjhscGFrbXpNLXBzM3pvUUl4alVzQXZVQTE1dE0yWDVvSlhlVENlNllrTEItUGRfNklhUUFCYk1nV0s5Tk10RTBvSVphNnRzMWNubzk5eUw0SWtuVXR0SjVOakljRTlobDRCaXJvSGRseVZtbU5hTHdDUFZiNXRYYlo1bjFSM0JkQTdDdC1qbmRjTHAzOGZ5N18?oc=5",
+   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
+   "group": "EVN",
+   "topic": "Khác",
+   "date": "2026-11-25T08:00:00+00:00"
   },
   {
    "title": "Thông tin chung về vận hành hệ thống điện Quốc gia ngày 24/11/2026",
@@ -2668,234 +2894,6 @@
    "date": "2026-11-17T10:16:00+00:00",
    "enriched": true,
    "url": "https://tiengchuong.chinhphu.vn/chu-dong-phong-ngua-ngan-chan-ma-tuy-xam-nhap-hoc-duong-tai-dien-bien-113261117152410172.htm"
-  },
-  {
-   "title": "Tập trung nguồn lực đẩy nhanh tiến độ 3 dự án truyền tải điện tại Thanh Hóa và Nghệ An",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVUlQR0t1U1RDN1ZWaEdCTjlaMEZ5Wm9KYmlVOHU5NHpqcENHZFItelhZdFBPVVd2QW9vUjJla3NnN21jTWhsMDBiZ0h4X08tZjNNdjZDeDUtb1M2X1JmUkZzSXZrZWVNY21DVzQwNUZCdFJaVkVvNjZiMnVDSFdzY1BuRzNxbThZUENmd3MyWE16NE1SaHBXam9jNmxjQWZseFNHNWpJYS11X3ZHUDJtM2pnNzctNGtyWUZ6cFFKai11SFJBZ0FKRW1kU21feEdD?oc=5",
-   "source": "Tổng công ty Truyền tải điện Quốc gia",
-   "group": "EVNNPT",
-   "topic": "Dự án",
-   "date": "2026-11-17T10:11:00+00:00",
-   "enriched": true,
-   "url": "https://www.npt.com.vn/d6/vi-VN/news/Tap-trung-nguon-luc-day-nhanh-tien-do-3-du-an-truyen-tai-dien-tai-Thanh-Hoa-va-Nghe-An-6-191-12821"
-  },
-  {
-   "title": "Bộ Công Thương hoàn thiện dự thảo Thông tư sửa đổi, bổ sung quy định về khung giá phát điện, khung ...",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNa0hfQ0F0OEpGaXpjQmF0SW9vaE8zT3cxcGFWODFpUE1zUDFLQ19HbEY5eWxtY2N2N1JONGpMUWdqU1MyTHhuc3hMYi03MnVOaDJWeFplNGV6clZ4cUxKZXdBWThjT2VJc0xuQ1RsOENVb0p6a0ZqN29OVUFXNkV3dURubV9leWQzZjFORkkxdm83dTU5a2lsX1JWQVVrdHRKanRya2hRT3NjNlpTbjgyQnlaZjJoalJqTHY5M0dtUVpYdUVyWExLUjJSMW94ZUwtaDFkZmNsVlgyR1ZnZ05YTEln?oc=5",
-   "source": "moit.gov.vn",
-   "group": "Bộ Công Thương",
-   "topic": "Giá điện",
-   "date": "2026-11-17T10:03:19+00:00",
-   "enriched": true,
-   "url": "https://moit.gov.vn/tin-tuc/bo-cong-thuong-hoan-thien-du-thao-thong-tu-sua-doi-bo-sung-quy-dinh-ve-khung-gia-phat-dien-khung-gia-nhap-khau-dien.html"
-  },
-  {
-   "title": "Khai giảng khóa đào tạo cán bộ quản lý cấp 3 khu vực miền Nam năm 2026",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZThiN1ZUbkZpZHBDYXZKNllXemp6VVpfWExQNHdLN25nOHNUc3lkSFBtTGEySXpYZ2ZoSWdWWjNnemRURVBEcHFKS0ttaElicEh0emVlYXdqUU5CQkFwZ2ktQ3RvV00zc3BNb1cybGN1MEk2UklhWElDUlVuR3RCZ1U1dk55TWxKUmx1OVlZQ1QyS2RUeElkaVlQcHI2Yk1LVlZ2NzlJNHJJOG4zSUY1MDgyU1ppRE9zZmlJ?oc=5",
-   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
-   "group": "EVN",
-   "topic": "Khác",
-   "date": "2026-11-17T09:22:00+00:00",
-   "enriched": true,
-   "url": "https://www.evn.com.vn/d/vi-VN/news/Khai-giang-khoa-dao-tao-can-bo-quan-ly-cap-3-khu-vuc-mien-Nam-nam-2026-60-12-510352"
-  },
-  {
-   "title": "EVN Board Member Cao Quang Quynh meets with delegation from China's Ministry of Water Resources",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORzhzZkFCakk2bGVHZXo0bi11N3ZCTkdKbWlkWDJFTUdnU1VPRFdCNkZfdHBOZnozbWUtT2hhRlJ5YURJdWg2MUo2Sl9HZkZybHhNMndnLXBnX2tZWHFUYnQ2NE5lRGdGMkdjOE1ITklQSl9tVzNkbEJJNldJcmMxdUg0bWdNam1kUkx0QW9WMWRBMlI5NmZlbU5VN0xYY1VwVVJkM0VvS1pCeXgxYTlwd1E2UHhIRnYtM1Zlbld6RVN3WWdCbkdOaDJQalNyS1l2RzZEUlRNelJsdw?oc=5",
-   "source": "Vietnam Electricity",
-   "group": "EVN",
-   "topic": "Khác",
-   "date": "2026-11-17T08:14:00+00:00"
-  },
-  {
-   "title": "Bản tin EVN số 44 năm 2026",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNGdQNFNDZ1RNLUdoRThtc1hXLUlSaG1qNG5ZaV9KWFcwWjBBUXNWZnFsUFNyZ2VBbVFoUkNaWVFTVVJoSTk4RmZ5amxfZHBpeWQxQWNWNHlMV2xtOWVybjFiNUMzTzRsNF92THZVQWNDMlFTaG8wZ2pLSnYybGFmN29sZDl1WVk?oc=5",
-   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
-   "group": "EVN",
-   "topic": "Khác",
-   "date": "2026-11-17T08:00:00+00:00"
-  },
-  {
-   "title": "Đà Nẵng: Hải quan phát hiện hàng nghìn sản phẩm thuốc lá điện tử trong hành lý nhập cảnh",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRG9EWVU0TzJ2a1duYlY0c0F2S183TXp3aE4wQ3VlVWZNcVRpZy1NVjJRdHM5YXZZdURpaDN4d19FbnB5LTFIQzRXUmprQVV3Vl9sVWhiLWIyTDFGWGo3WWsxWmNDelJidEFEOHVPX2x0R3BwWE94akk2MDZJSXhLNEZnaEI0c0lYWmN4OWFWcWIwNURlZ1hxcGVWMjdUQXFEd0Q0VmFkV0pZTGY4bFd3R3JKcW0yY3dvX1VBQWMyTHZRbTFrb3ZWcm1FTHVWWTBBcHpyZ1dPWS0?oc=5",
-   "source": "tiengchuong.chinhphu.vn",
-   "group": "Chính phủ",
-   "topic": "Khác",
-   "date": "2026-11-17T07:59:00+00:00",
-   "enriched": true,
-   "url": "https://tiengchuong.chinhphu.vn/da-nang-hai-quan-phat-hien-hang-nghin-san-pham-thuoc-la-dien-tu-trong-hanh-ly-nhap-canh-11326111721002419.htm"
-  },
-  {
-   "title": "Công ty Điện lực Huế tổ chức hội thao nhân kỷ niệm 50 năm thành lập",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRWtlZnpWNnktT3VNY3cyeXhDSm9HVmpzMW9XN3JlSXhWV1JEN1VjUHhYYlR0X2xSdE9KQXUyMHdRT1FlUkh3X2NtdDBCM1hhV2JaZ0szTHZDUmNaUDNnNTlaREw2Q3F2UFpVQVBLcWxYTDhlMGo3WlRQNzYxRmRKYlJZTk9VM1JxTVJmOWJCbDhMNUQ1a3p4Y0VNb0hXWUx1Rmc1RnA3SEVfU05GbklKVDlCcWthaW1Ra1E?oc=5",
-   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
-   "group": "EVN",
-   "topic": "Khác",
-   "date": "2026-11-17T07:40:00+00:00",
-   "enriched": true,
-   "url": "https://www.evn.com.vn/d/vi-VN/news/Cong-ty-Dien-luc-Hue-to-chuc-hoi-thao-nhan-ky-niem-50-nam-thanh-lap-60-2005-510350"
-  },
-  {
-   "title": "Thanh Hóa chấp thuận chủ trương đầu tư, nhà đầu tư Dự án Thủy điện Trung Sơn mở rộng",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQXhOWkZ5STlmSFNLVjZxVGlKY0RKbTVDemlsSW0wWTRIeWwtZ1A2RHJJTEdsRnE2a2pCeUZkTjMycUtHdFhLN1IxcThBWTJYUDM0cERMMGF6LTl5VW5oYWplU2FidHJHSTF0bzd5X3laaVVVOG9TQjRndl9SektfLUpyYWxZa29VdFpqUUc2bDR4ZkRFcE11Z2hnZHRkQkFyeEpJSlluWWEyV3pMcEpzZWFGMUxQNXdINHhWTjlxSVViVldkNjFhdDJCcmU?oc=5",
-   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
-   "group": "EVN",
-   "topic": "Dự án",
-   "date": "2026-11-17T06:03:00+00:00",
-   "enriched": true,
-   "url": "https://www.evn.com.vn/d/vi-VN/news/Thanh-Hoa-chap-thuan-chu-truong-dau-tu-nha-dau-tu-Du-an-Thuy-dien-Trung-Son-mo-rong-60-13-510348"
-  },
-  {
-   "title": "EVN leader inspects progress of key power grid projects in Quang Ninh",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVDFaRm1hckk2WEUwRW1hNnBWeFdPQWdtUk9SbjZmT1pKN21DZUZWM3lkZHpRZ3h1TGxoT3FvVVVpQ2NpNXBxM2lrYXJ1N0tuRjhxeV93ZGQyNzV5OElzVldxMmxsOGZVRm1HSC13b25wNTlTTENON1llRHBOM09yemRXcTFwTHhLd3gwOEgyekk0NjNHOVA2ZkE0YVo0bGJQdnRtdVF0aWdyaTlpejdxTTJ4TTlHbzNQaWF0a2NRbFc1VFlu?oc=5",
-   "source": "Vietnam Electricity",
-   "group": "EVN",
-   "topic": "Khác",
-   "date": "2026-11-17T05:24:00+00:00"
-  },
-  {
-   "title": "EVN đứng thứ 3 trong Top 500 doanh nghiệp lớn nhất Việt Nam năm 2026",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWnlkbUU1MGlacklrOTFmNkgzWUJCYlpLUTFOd25ILTd5b3BwWnF6MDNnNE51TzRuQmR5N2R4amY1cEd0enRlSmhObkRSc2R0RWdvYjhCMlBqdWxWd1dIZmR0YkVIX0RMclF3NUFRTFZPbzZCMldqWnNtQko4YWxyWFJKRUQ4bjB2ZVhpQzZQQnNfTXhPZzk3Yl9DTkpKX05BN2UtbkFzMkFDS2s5TnN1Y0p1OE1JRG9i?oc=5",
-   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
-   "group": "EVN",
-   "topic": "Khác",
-   "date": "2026-11-17T04:44:00+00:00",
-   "enriched": true,
-   "url": "https://www.evn.com.vn/d/vi-VN/news/EVN-dung-thu-3-trong-Top-500-doanh-nghiep-lon-nhat-Viet-Nam-nam-2026-60-12-510347"
-  },
-  {
-   "title": "Lãnh đạo EVN kiểm tra tiến độ các dự án lưới điện trọng điểm tại Quảng Ninh",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcUJJdWRkTUtxaTFRSHlYc3VwTFJNXzZwS09fdk82LW9SQ01wSUhVUTJZV2tiU2F2Vl9BWW9HUVh3X1NaVlNZUlVXM2w1OHRXemw4UzVKaFZGZ04xRW0weHEyYmVkSUQ0R3BFX2xaeTRtaUNnbS1yanVVQXZsTEZfelNSTEhrQUR2VVp6RFJsSDlydGpvNUpOeTJ3b3BHM0VXVjlTWVJlR0dHVU9UVHM3UG5ubDNfX0RydVBHeDNBVVBVQQ?oc=5",
-   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
-   "group": "EVN",
-   "topic": "Dự án",
-   "date": "2026-11-17T03:34:00+00:00",
-   "enriched": true,
-   "url": "https://www.evn.com.vn/d/vi-VN/news/Lanh-dao-EVN-kiem-tra-tien-do-cac-du-an-luoi-dien-trong-diem-tai-Quang-Ninh-60-43-510346"
-  },
-  {
-   "title": "Thông tin chung về vận hành hệ thống điện Quốc gia ngày 16/11/2026",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQTUzbEpLYkh5bUw4a2E4Y1pERG9qZ3lXcXdGUllpUy1KYUZmVHM1NWcydWlHMjJ0bU9fQmV4d3dodkRyRXFXT1BsRWVtb2FSUE1xa2hHZzlIQWJvWXFNWmN0U1JGWklfZmRlWVpMWVZFczRuQVNEWjBrUDFOVUtmaDB0d1ZxTXZscUNWVWxkYlFKZEI4QzhXYmZNa1dfYUN5MUNJdDA4aUdZVG10dmxTU0RRY2FaQQ?oc=5",
-   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
-   "group": "EVN",
-   "topic": "Vận hành",
-   "date": "2026-11-17T03:33:00+00:00",
-   "enriched": true,
-   "url": "https://www.evn.com.vn/d/vi-VN/news/Thong-tin-chung-ve-van-hanh-he-thong-dien-Quoc-gia-ngay-16112026-60-2015-510345"
-  },
-  {
-   "title": "Chương trình đào tạo của NEPC được công nhận đáp ứng tiêu chuẩn nghề quốc gia của Đức",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTWNDczByQzRneGVXZVRRTi1JeTRQdmY0Ym5OV3JLdnNPeTlURWl1MzVWazN5d0o2TlJIRG5JVnFlSXctTVBTazBRdGhIa1dMeHpmWko4b1JDMzNTQzdSYk5xZFctOWxsN3JtS0ZENlYtZkNDbWcyU0RFM3JxRVZ4V1lzUHJ1b1hYS0o5QmxPNVdvV1FvM2k0VmFlNEwwbUZWNmtRcHRJS0tISlpZcEhpMFRXVVRuTC1TZ1JObWNNR2N2RU9WUW5QN29EaG91R1k?oc=5",
-   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
-   "group": "EVN",
-   "topic": "Khác",
-   "date": "2026-11-17T03:16:00+00:00"
-  },
-  {
-   "title": "Sinh viên Trường Đại học Công nghệ Đông Á hào hứng lan tỏa kiến thức tiết kiệm năng lượng",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMk5uYndoTWxHcHRyQThwaTNDbTdyaGVJMFc0Z3FuZDllM1FfMXBBMS1yUHdtVGpuYkRfUTFMb0g5R2p6YnNUVTg2dVVzdjZCcGFuU3VGaW9yTEM0c1p5SWJvNmhUeEZzMWZHLUtueXpkNHFxQVE0VzhmTlhtUjd2ODNMRGFsOU5RTExuYV85dkFMUGlRVGMwZEZPVDNacS1KRm9wam5vYzZZQTgyR1E3ajBlM1Fsc2k5WHFxMWxGRE1PZU81YXVxNHZFYjhaS0M0U2pya0J3?oc=5",
-   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
-   "group": "EVN",
-   "topic": "Khác",
-   "date": "2026-11-17T02:59:00+00:00",
-   "enriched": true,
-   "url": "https://www.evn.com.vn/d/vi-VN/news/Sinh-vien-Truong-Dai-hoc-Cong-nghe-Dong-A-hao-hung-lan-toa-kien-thuc-tiet-kiem-nang-luong-60-666-510342"
-  },
-  {
-   "title": "PTC3 phối hợp với Công an tỉnh Khánh Hòa bảo đảm an toàn lưới điện truyền tải trong mùa mưa lũ",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQU1l2U3NGcm1QNmk0OVNJbVo5NUlzOGtxdzZsZGFsQTh1RnJpRlN1SmVNbXFGSTlxYWVQS3lmWHlSSVU4V1UwZk9Td2tEd3gzV1lNSnFrWTBfbEhVVkZJazN0WnJIUzlqbWk2TnE2WHFYUnYwc205TDgxQlRSME1lTm9xamVBVmxXYVU1andGOTRNeDYzN1piWkxTMUFvSWU4cExQbTFpTDBONFpTUzFuZnpOcklweXk5d2h0Wm9vTWtpUWdGZW5FTUdIZnNxNGg5X0pPLUFmNWxJNkk?oc=5",
-   "source": "Tổng công ty Truyền tải điện Quốc gia",
-   "group": "EVNNPT",
-   "topic": "Vận hành",
-   "date": "2026-11-17T02:24:00+00:00",
-   "enriched": true,
-   "url": "https://www.npt.com.vn/d6/vi-VN/news/PTC3-phoi-hop-voi-Cong-an-tinh-Khanh-Hoa-bao-dam-an-toan-luoi-dien-truyen-tai-trong-mua-mua-lu-6-191-12820"
-  },
-  {
-   "title": "Quyết định số 52/2026/QĐ-TTg quy định cơ chế phối hợp xử lý nhiễu có hại giữa đài vô tuyến điện phục vụ kinh tế - xã hội với đài vô tuyến điện phục vụ mục đích quốc phòng, an ninh",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT2pyWE1jOXNiVUFmd0RnSTBJelF1ODBhWkw3STV3Vjk4a2d4azBxTlBsdnRBd2h6N1FHRW1IWDR6Ylp0X2lPZUFlSVRWV0Y4dTY0NzZRcVdjT0hETlVuckh1MmFMdnNlNEhjaDVONWhGdHNweGNlbFdaNzI2dWhycw?oc=5",
-   "source": "Cổng Thông tin điện tử Chính phủ",
-   "group": "Chính phủ",
-   "topic": "Chính sách",
-   "date": "2026-11-17T02:20:22+00:00"
-  },
-  {
-   "title": "Công đoàn Điện lực Việt Nam thăm hỏi, động viên người lao động Điện lực Mường Nhé",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb0ZpSDdyNXFENTNQNS1rbXZBZ25jSzZ1ZWJvZ0FlZ0l2UEU0OTM2XzhaZDY2QWx1WFc5WUZlcUpXZkNaYWs1b3ZSQmxHM20ybHhVTzkzT3YwbzNXOF9oRmQ4QTFyZ2VMSlRweXB5b3VjMkhIZnRDQmY2Y0JKbWR1TTd3T3dqb29SXzZfR3ZwNHlhNVFJaDNYM2xxUDNBdTRLTWdjbGk0QnN1X3BBa3dqajdfVy1fX285eGJlZGI1Uk5UMndQSTBXSG1Faw?oc=5",
-   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
-   "group": "EVN",
-   "topic": "Khác",
-   "date": "2026-11-16T10:32:00+00:00",
-   "enriched": true,
-   "url": "https://www.evn.com.vn/d/vi-VN/news/Cong-doan-Dien-luc-Viet-Nam-tham-hoi-dong-vien-nguoi-lao-dong-Dien-luc-Muong-Nhe-60-2030-510340"
-  },
-  {
-   "title": "Đảng ủy EVN chỉ đạo tuyên truyền các sự kiện văn hóa, lịch sử trọng điểm trong tháng 11",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOajhKdzZYeEZNa3lNdDdEX05yZTVIYmtEb1N6bFY0OEYwYkxvc296YkhVcTJaN2ZLeDZhbDVVWWRMR0ZDS1BJY01sWXoxd3BEV3FXZEk0Z19JZlpSS3Z0YzIwNDVwRWwySlVDY2w1cnRGUVlKTHdFQmFnMHNGUTJwZlpRTWMtZlhSbFVfN2hiYzRTZE5qUVdDRXlvSkxNaGNCNXV6WmNvMHg5MkZzaEl1elNWa3pMS2x6LXNCQ09YYUstcWdLcE11cUpadVY2OFlkZFE?oc=5",
-   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
-   "group": "EVN",
-   "topic": "Khác",
-   "date": "2026-11-16T08:16:00+00:00",
-   "enriched": true,
-   "url": "https://www.evn.com.vn/d/vi-VN/news/Dang-uy-EVN-chi-dao-tuyen-truyen-cac-su-kien-van-hoa-lich-su-trong-diem-trong-thang-11-60-183-510337"
-  },
-  {
-   "title": "THÔNG CÁO BÁO CHÍ KẾT QUẢ THỰC HIỆN NHIỆM VỤ THÁNG 10 VÀ MỤC TIÊU NHIỆM VỤ THÁNG 11 NĂM 2026 CỦA EVNNPT",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSE9wMDFmOEcxcnh3cXBCQnducVJ3TFVjSzBKSnRpSFJoWlJqa0FFMTNwSXJBNUhZVi1kcTFFVVA0cTl3TG1saFlLVUdUd0Y1d3hfOG1yVXZqWl9wRmpxakppLXdZQWZ6V2hrb1hVOGxmY3pFNVh3YmEwanRBWlRRM21sOUxZaWVqZWcwVWZLeDNELUIwdkhCZnU4a0szTDFHWmhKOUozUERLUnB5OVN6NXlOUHJENlRDM2lTMTN0YUJWbzhmS2NtT1ltMXo0N2JxTlpUZGJLZndSTnlGQXdYNHFOcHRKeTQ?oc=5",
-   "source": "Tổng công ty Truyền tải điện Quốc gia",
-   "group": "EVNNPT",
-   "topic": "Khác",
-   "date": "2026-11-16T08:00:00+00:00"
-  },
-  {
-   "title": "Q.TGĐ Tổng Công ty Truyền tải điện Quốc gia Hoàng Xuân Khôi làm việc với Ban Quản lý dự án truyền tải điện",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNR2k5OVZoN20yZlBmc1YxYXRGT0lUUFlkR1J2aUdQUUlCemlORC04V2xfWF8taEwtUWFpcExLN3BGNkRjTXdsQzhtVkRYUEo2em03ay1FSE9rZGswcDVrYUhhTmd3NXFWckFpV0N3RzhreFFoSlh0d0lVejFNNzBvZ1RDMlhiY2ZYVDluVXRXc2c5Um5zN3hFS3FTQ0VSUGNSckhRa09VVUM5NExJWmFzUlozaDBLOUtGbk5YZ2pNNnpnT3cwajc2czdJc0NSakpQMmhUOG5tZ1FMczVDZnZGT2dfQWtlZ2R4?oc=5",
-   "source": "Ban Quản lý dự án Truyền tải điện",
-   "group": "EVNNPT",
-   "topic": "Dự án",
-   "date": "2026-11-16T08:00:00+00:00"
-  },
-  {
-   "title": "EVN phát động Tháng hành động vì bình đẳng giới 2026",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaUNoQWVQOUhBcVpFNEFiWEMtQ3lBeXlHdmFMSVBRYTFsdnZPMWdTRkNkTHpDNkJMVmxaZUU0SVZ5eFpHRldLbEd6cDJ5cTBiZGVlZDNJMlBTVGFmeWlhdTRWaUxLWEktZHBDNTdIR003eURjTkJHXy1DSm9rMWpkOGh5bEZfWmQ4OUlCS2xJb1FnSlNLajNzZVFJS05MU2tHdWNxeQ?oc=5",
-   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
-   "group": "EVN",
-   "topic": "Khác",
-   "date": "2026-11-16T08:00:00+00:00"
-  },
-  {
-   "title": "Bộ Công Thương phê duyệt khung giá phát điện loại hình hệ thống pin lưu trữ năng lượng năm 2026",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QZTVnQzc1Rk04Q0otdWpZVlZwUFA4YjZINVpCaUFZclNLbXpvaVJMR2VIemg2NFB1WlpmVHViWXFneEd4SjN2ZXZaWjJybWlHYWwwa0E3Z29mVmtGOC1R?oc=5",
-   "source": "moit.gov.vn",
-   "group": "Bộ Công Thương",
-   "topic": "Giá điện",
-   "date": "2026-11-16T08:00:00+00:00"
-  },
-  {
-   "title": "Diễn tập phòng chống khủng bố tại công trình Nhà máy Thủy điện Lai Châu năm 2026",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYnJ5MDFRdzUtNXVBbUN6YVZSMU1BSkdaV1RsYmNrSDUwOUJJNWR6QUxickhlQ3VBdTg2S3NrVDlINmdDUmw5SUx1c09vQzNkZTBob09TUGRlVEoyRzVrOWREMVFwcHBIZlFMdTlmU2pqZ2pVY1M3UDdBMklJYmpyaEdHTkpYWW4wR1h3Wko4aFZrVGotanNhN3JPR2VvOS1VdndVWFZQaFlIdHVlOU5LZFhCdjZ2RUpTQ0EtTGxDTkV2SjN3dG0tVw?oc=5",
-   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
-   "group": "EVN",
-   "topic": "Dự án",
-   "date": "2026-11-16T07:15:00+00:00"
-  },
-  {
-   "title": "Sáp nhập Trường Cao đẳng Công nghệ, Kinh tế và Chế biến Lâm sản vào Trường Cao đẳng Cơ điện Nông nghiệp và Môi trường",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNd3MwRUU0OVVNUFFjMnFNM0xEZGhuV256bVFxSWExZzFtT2ViTU9WdUhtVTVYY05rMlRxMGd4TFhXRWlRSVdreVpIbzRxcGhyLWN6amhrTVRoODRJNFF2SUtvdzU3Y05DM09FQVd6NDFhV193NFpNT3dRalZZaHIydDdsa2JPbU9ZbTY3S3lyNjZObDFXRWxrdlZ3V2xwelJhaEkyamdwVWhVUVFBLU12LUpoa0dvQ3NEMEhiZ2hVaF93MnFMem9pSmJUbXpxUHdpWk1xcEFTSnNMQjlFV1htcFJCbzhRMHVINjF3MjNJbEk2d0ZtZU5nOC15WEVpeHJNa0Fqc2pxSQ?oc=5",
-   "source": "xaydungchinhsach.chinhphu.vn",
-   "group": "Chính phủ",
-   "topic": "Khác",
-   "date": "2026-11-16T05:08:00+00:00",
-   "enriched": true,
-   "url": "https://xaydungchinhsach.chinhphu.vn/sap-nhap-truong-cao-dang-cong-nghe-kinh-te-va-che-bien-lam-san-vao-truong-cao-dang-co-dien-nong-nghiep-va-moi-truong-119261116100855369.htm"
-  },
-  {
-   "title": "Sáp nhập Trường Cao đẳng Cơ điện Tây Bắc vào Trường Cao đẳng Cơ điện Hà Nội",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYm9QTkZxbHZlMEI3M0RDYnpqMmFxd0x6WThoZmpMUV9PQWl2QU5iNFVUblB3TU9TcmFLTU01aENOd2oyeEF1T0dzbVhCQ2pNYXo1blpybFMxNmRvT0ZtZUFxZVRYQ2hOV1VCNUpma2VjeVNyQ3hnalhsRDNwODJUX2xxT3kyRnIyQnZrRXk4cWFGcDU3dS1aSVpYOExUQ2lCWGlBNXlHak5HcjhDaUhsZ2F0T0xiX0R4ZDJLMjFQMXFjSHBjNlJ5dEtVSkRFaWF0?oc=5",
-   "source": "xaydungchinhsach.chinhphu.vn",
-   "group": "Chính phủ",
-   "topic": "Khác",
-   "date": "2026-11-16T05:00:00+00:00"
   }
  ]
 }
