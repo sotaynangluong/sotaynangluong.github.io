@@ -1,7 +1,9 @@
 {
- "updated": "2026-12-13T14:00:53.450852+00:00",
+ "updated": "2026-12-14T02:19:26.891406+00:00",
  "count": 300,
- "errors": [],
+ "errors": [
+  "Chính phủ: HTTP Error 429: Too Many Requests"
+ ],
  "items": [
   {
    "title": "Những người nối dài hành trình Tuần lễ hồng EVN",
@@ -92,6 +94,16 @@
    "date": "2026-12-12T11:47:08+00:00",
    "enriched": true,
    "url": "https://ptc3.npt.com.vn/tin-t%E1%BB%A9c/tin-ho%E1%BA%A1t-%C4%91%E1%BB%99ng/th%C3%B4ng-b%C3%A1o-%C4%91%E1%BA%A5u-gi%C3%A1-t%C3%A0i-s%E1%BA%A3n-thanh-l%C3%BD-n%C4%83m-2026/"
+  },
+  {
+   "title": "Công nhân Công ty Truyền tải điện 3 kịp thời cứu giúp người dân gặp nạn",
+   "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOdnR1a3lweVNNWmRQZzktNUVSNTFiRmdCNkhDUTVXS0pvSm45ajBnMFFNaUJGWTk0RGh1VlJlc3NUTGY3bGlwQk1fdlpqeWcwajBIb0lrVndiVGZzV3ZBdkh0dllnckdtU0w0MkI1dDNzc1JfMWw4TkU0TnNTNDh3Z01rVF9iNURPd0NtWjhLLWcwbldISHQ5czhET0VzUlZldTl3c2NFVU9DT1l3ZHBVODVQaWlmMVN0YktfRE1EMk1vNlQxN2Rwam1mcmhXbmo2anBjUmd3RXIxLU1iaE9nemVQUHl5VjZacFF4elZ0Z2cycUN6Tko4d3NBRzBpMVEwZWRkcVpsc3pQVHlCUV9Tam9xRnpITGhkNk9GXzFfSjRfRjBQdEhXcDY4djVQc0ZqbDVyeHF0OFRJdjMzQ2YxcDhjYk8yUFc3YkZtaERBZjFtc1VvcFRyamRJV2JGZjllTDF4dEhrcnVTQnRYcDRB?oc=5",
+   "source": "Công ty Truyền tải điện 3",
+   "group": "EVNNPT",
+   "topic": "Khác",
+   "date": "2026-12-12T11:11:35+00:00",
+   "enriched": true,
+   "url": "https://ptc3.npt.com.vn/tin-t%E1%BB%A9c/tin-ho%E1%BA%A1t-%C4%91%E1%BB%99ng/c%C3%B4ng-nh%C3%A2n-c%C3%B4ng-ty-truy%E1%BB%81n-t%E1%BA%A3i-%C4%91i%E1%BB%87n-3-k%E1%BB%8Bp-th%E1%BB%9Di-c%E1%BB%A9u-gi%C3%BAp-ng%C6%B0%E1%BB%9Di-d%C3%A2n-g%E1%BA%B7p-n%E1%BA%A1n/"
   },
   {
    "title": "Công ty Điện lực Huế tổ chức Lễ kỷ niệm 50 năm Ngày thành lập",
@@ -542,16 +554,6 @@
    "date": "2026-12-10T03:21:00+00:00",
    "enriched": true,
    "url": "https://www.evn.com.vn/d/vi-VN/news/Ba-linh-truyen-tai-giup-nguoi-gap-nan-tren-duong-lam-nhiem-vu-60-2005-510627"
-  },
-  {
-   "title": "Công nhân Công ty Truyền tải điện 3 kịp thời cứu giúp người dân gặp nạn",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOajhzald4TEdlaE1UbzF6ZkZ1UVgxRVdRRUdtZVNvbVlVMXdaeVk1TlZrZmo2aFl0RDA5MXBpQjE1RHhWS3J6OC1mMHVXODVoeWVHWlowS2lzSjJsZHRUWEY4bFFMZ2lFTlhJVUNLb0hlZU02UzZlcktiMTNXcWYyQjAyaW5STmltR0xfSWYyM242bjdZeHZSd0hzNm01aEpNNkFVOE5VODJnTmVCV2ZPSkhpaTQ1UGh0Vm5kcg?oc=5",
-   "source": "npt.com.vn",
-   "group": "EVNNPT",
-   "topic": "Khác",
-   "date": "2026-12-10T02:44:00+00:00",
-   "enriched": true,
-   "url": "https://www.npt.com.vn/d6/vi-VN/news/Cong-nhan-Cong-ty-Truyen-tai-dien-3-kip-thoi-cuu-giup-nguoi-dan-gap-nan-6-191-12897"
   },
   {
    "title": "Đội QLVH đường dây Chà Vàl đẩy mạnh tuyên truyền bảo vệ an toàn công trình lưới điện truyền tải",
@@ -2843,6 +2845,14 @@
    "date": "2026-11-26T08:00:00+00:00"
   },
   {
+   "title": "Phát triển điện mặt trời mái nhà, bảo đảm điện cho tăng trưởng",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORkdzUG92YWQ2WGU0ZkFfanhaUjhJMWgyelZOQXFlbDVwNXJQSUlPOHN6dl9wWFpiWHVkNUVfa3A5TkVZeXdVR1lEeVhmMzMzUE5fYy0teUFmdHJFcVZ1UkVudWZieHdacGNKUDVBM002WUJlTjUyWHRKdTNRM0dsakxBYUhCcFZFWGNwZFVySzRkQ1A4LXhFV2F3?oc=5",
+   "source": "moit.gov.vn",
+   "group": "Bộ Công Thương",
+   "topic": "NLTT – Lưu trữ",
+   "date": "2026-11-26T08:00:00+00:00"
+  },
+  {
    "title": "EVN tổ chức Hội thảo nâng cao hiệu quả áp dụng CBM và triển khai RCM đối với thiết bị lưới điện",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVkFWMmxsRnNLbmtYMm5nZ2tCSTNOYUt4LUwtZHpuYjdoQzhHUEU3V1dqTkIzTW5JTkZTdkZ0bFdhMUVvUVczcDRiOFUwSVlSaFd1WFR5N2FoVzNEWXZFV2ltRkR5bS1jQjRMWWNmdTM1MEdISk5BOHpNd0d5QTVVaFRORkZzV2hUa1JZc1ZRUDQxVU9BOU9hSnRvZ3VVV3A3SjdMeXJkdm9Rd1R5eXZUNkltMGdhb1JMdlo5S3E4dVFWU1o2c0N2VVoxU1p3NkpyM1BUMjhIb3dWZlhE?oc=5",
    "source": "Tập đoàn Điện lực Việt Nam (EVN)",
@@ -2871,16 +2881,6 @@
    "date": "2026-11-26T03:36:00+00:00",
    "enriched": true,
    "url": "https://www.evn.com.vn/d/vi-VN/news/Thong-tin-chung-ve-van-hanh-he-thong-dien-Quoc-gia-ngay-25112026-60-2015-510448"
-  },
-  {
-   "title": "Truyền tải điện Quảng Ngãi chủ động bảo vệ thiết bị trạm biến áp trước mưa lớn kéo dài",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeE1Ka2paWW11Q1pORGlEbkVSV1k5bjcxWTRDNTRHZGNTb2sxVWlSeHpDVEs3amxSN0ZrZVpkMnJLTG4xMUg1VnhKUDd3WFJnckpzbko3NHlMdnA4ZGJmZWZNdE9ZWFFGOHJTY1Q1NkFYN2lXNjVDUnVzcWxvS2FheHI1c180SXVYNHJHRVh3aGZkZ29iUklJc2FKanhVSkhhUmNIaUZXVnN5NEtzRnRtYlExbzhSNGcxUUYwZ284OXNGbmJ3YlZlcXJJdlJVQzcz?oc=5",
-   "source": "Tổng công ty Truyền tải điện Quốc gia",
-   "group": "EVNNPT",
-   "topic": "Khác",
-   "date": "2026-11-26T03:02:00+00:00",
-   "enriched": true,
-   "url": "https://www.npt.com.vn/d6/vi-VN/news/Truyen-tai-dien-Quang-Ngai-chu-dong-bao-ve-thiet-bi-tram-bien-ap-truoc-mua-lon-keo-dai-6-191-12852"
   }
  ]
 }
