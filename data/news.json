@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:57:04.573517+00:00",
+ "updated": "2026-12-16T04:55:32.963903+00:00",
  "count": 300,
  "errors": [],
  "items": [
@@ -32,6 +32,26 @@
    "date": "2026-12-15T11:03:00+00:00",
    "enriched": true,
    "url": "https://www.npt.com.vn/d6/vi-VN/news/Chu-tich-HDTV-EVNNPT-Nguyen-Quang-Trung-lam-viec-voi-Truyen-tai-dien-Lam-Dong-6-191-12917"
+  },
+  {
+   "title": "Họp trao đổi, thống nhất phương án điều hòa nguồn nước lưu vực sông Sê San, Srêpốk",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN1dxdktUQjZKTlBFelBiaTZFdndhRTVnQnhZem1NNTBDZUxLbFBTVkgtbDBleF9iNjB3eW1jRW5SdmhJZzhZMlA3aGJESW5BTEhuSlhvX0ZzUnFXaS1FOWp4MVIzRlQ2Z2xjeEtyV1BIbWh5R043eWI1SXlhdzFkYXMxeGM4QU9VMFBreW5IRWlHVDZpQ2xIY1VhNERUYlhYTGJ2dWhnQmVOSml1ZlZTaEFWV2JBbmx1dXZzb1YzNW5ya2l5Y2tUQQ?oc=5",
+   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
+   "group": "EVN",
+   "topic": "Khác",
+   "date": "2026-12-15T10:27:00+00:00",
+   "enriched": true,
+   "url": "https://www.evn.com.vn/d/vi-VN/news/Hop-trao-doi-thong-nhat-phuong-an-dieu-hoa-nguon-nuoc-luu-vuc-song-Se-San-Srepok-60-12-510700"
+  },
+  {
+   "title": "Cổng thông tin điện tử Bộ Tài Chính",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPNkdsdWlSWjFRaUhrVU9wR0N4SjNjTzFqbHplbFBkMndCUktiZDFOalZlRnpYU1c4TTgxWTh2VllKazdWYXgyQzNCNkNrbVFqS0lxaUpITXVRdHZEY0tnTjAxajZuZERSYko1MFJ6M25IQjBrZE9RbTM0U045NFdFaXNrMHNFaS14XzZiYW1wMU5SemdoQThLOF90SGpJcGVSNE41bDdBQmM1b1YyNDhWcUVKYkJIQnM5cjRyTmJkMEp3TGVfelpsci1MSlVUSVZQS3lMLUxsYnJtM0duY2ptS2g5SFRFVmg5RFpQU24yTmk1VVBFT2ZmM0dXLUR4dDJPVlNuck80SmVfU0d2cFVpQmJmQQ?oc=5",
+   "source": "Cổng thông tin điện tử Bộ Tài Chính",
+   "group": "Bộ Tài chính",
+   "topic": "Khác",
+   "date": "2026-12-15T10:23:13+00:00",
+   "enriched": true,
+   "url": "https://www.mof.gov.vn/tin-hoc-thong-ke/tin-noi-bat-6/cuc-cong-nghe-thong-tin-va-chuyen-doi-so-bo-tai-chinh-viet-nam-chia-se-kinh-nghiem-chuyen-doi-so-voi-hoc-vien-kinh-te-tai-chinh-lao"
   },
   {
    "title": "Cập nhật, củng cố kiến thức, nghiệp vụ cho cán bộ công đoàn các cấp trong Công đoàn Điện lực Việt Nam",
@@ -142,16 +162,6 @@
    "date": "2026-12-15T02:56:07+00:00",
    "enriched": true,
    "url": "https://vioit.moit.gov.vn/vn/tin-hoat-dong-nganh/bo-cong-thuong-phe-duyet-de-an-thuc-day-thuong-mai-dien-tu-xuyen-bien-gioi-den-nam-2030-7517.4056.html"
-  },
-  {
-   "title": "Cổng thông tin điện tử Bộ Tài Chính",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNd0tkUnFESUpRWWJVRk5uZ2Q4RnZFSGVHeUtvTmNNYmlfNEpabUM2X3BVU0JYc2xHdmVnR0dHaXVtWU5RUm1Wc3pjS0xDelBZQ0FIUjZheHdyUXhDUWQwaUR0RnV2cnU0WV9qNWV1QjRfeUZIbS1YaDE4bFp1QWFhY2Jqa2NfZVc0ek9lUkswbnRRNzBWMXdUWDE5TkpTeFlidm1MSmZ5YUdMRXVnX05iY1NnZmFXS1lFSzdyVGpZRE95c3dISWVleU1MUEw1ZWZIZWJKUHZ0VkJPdlgxRFFRTFhSY0tTN19lbTVUT0szNEFCUTFkcmlvZ0JNSW9yUlFIdDRTWFVfUQ?oc=5",
-   "source": "Cổng thông tin điện tử Bộ Tài Chính",
-   "group": "Bộ Tài chính",
-   "topic": "Khác",
-   "date": "2026-12-14T17:50:37+00:00",
-   "enriched": true,
-   "url": "https://www.mof.gov.vn/tin-tuc-tai-chinh/tin-tuc-su-kien-8/toa-dam-doanh-nghiep-viet-nam-hoa-ky-kien-tao-cac-nganh-kinh-te-moi-chuoi-gia-tri-moi-va-dong-luc-tang-truong-dai-han"
   },
   {
    "title": "Giải thưởng Công nghiệp, Thương mại, Dịch vụ Việt Nam: Khẳng định giá trị, vị thế các doanh nghiệp thuộc EVN",
@@ -2873,24 +2883,12 @@
    "date": "2026-11-28T08:00:00+00:00"
   },
   {
-   "title": "Bộ trưởng Lê Mạnh Hùng làm việc với Bắc Ninh về công nghiệp, thương mại và năng lượng",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb1htZG1zdkdZMGJVSnJGRkFkajFDWEZta0VpSTlSbHFDSm5HLW51ckJESGxDVnVEZ19JWldyano4Z2c1dlE3ZEVJbXpMZnVGSnc0WUpBTUFBb19VeTRneEhhQnZIdmo3clY5eklHU1lTQ0RYQUxCZW5aNWZFQnJIVUFyQmVmRjQ4R2tINkpFQTFlM0ZzMEl2TGZNckRQSmRxZGVmM1QtZjl6YkI4RHJLb0hSYlZybF9sMURWdEVR?oc=5",
-   "source": "moit.gov.vn",
-   "group": "Bộ Công Thương",
-   "topic": "Khác",
-   "date": "2026-11-28T06:23:00+00:00",
-   "enriched": true,
-   "url": "https://moit.gov.vn/media/video/bo-truong-le-manh-hung-lam-viec-voi-bac-ninh-ve-cong-nghiep-thuong-mai-va-nang-luong.html"
-  },
-  {
-   "title": "Thông tin chung về vận hành hệ thống điện Quốc gia ngày 27/11/2026",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTzhUOEIxMi15VHFsZnBfc3c0Mlp0UHdGaHpJWmhEdl9mbTk5Z3h5X3pMU0VxLTY1U25rN3ptUEpuV0tGOHN3VDNvZFJGQ2pORkF2ZFRGbk5RdHZVNzdzY25CQ3MyU3A2dFB4S2JISU1jT0pSWHRVYnVGMGJWY1pfNElsSkNyUkZQXzVWOVRCelpUVTZqMVp5aXA2eUQwQXlLems1VWlMZ0tGNmpVYzRXVGsybV85UQ?oc=5",
-   "source": "Tập đoàn Điện lực Việt Nam (EVN)",
-   "group": "EVN",
-   "topic": "Vận hành",
-   "date": "2026-11-28T04:00:00+00:00",
-   "enriched": true,
-   "url": "https://www.evn.com.vn/d/vi-VN/news/Thong-tin-chung-ve-van-hanh-he-thong-dien-Quoc-gia-ngay-27112026-60-2015-510472"
+   "title": "Bộ trưởng Bộ Công Thương làm việc với thành phố Bắc Ninh, thúc đẩy tiến độ các dự án lưới điện truyền tải phục vụ tăng trưởng kinh tế",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNbFI0OTBVS2hncVVjN3VHY3RhNFBLbW5sS1dmcWJWazBQVm4xOG1abl9SRGJ4Vng3Q2Z2VFNkOTBmSzNGZkNEWlVhYVhsR1lWb1NzbzdHVDA2SDFBRUxHVXZDNVZmWVRFMnlaWWY1ZUdkaG5GdGRzUmp5aFY0TnNxb0dkSWZZVFZyaml4VDMzVEtEQlRscTVPMktoaEh4X0k2ZjMwVGlTX3l6VzhsVld6ODgzdDVFcVIwUFRleWVWeXZkQ2dLRHEzRDJVcUR6WThyLU11X05uVndOSEh4NGRKNFhRaHJmWUxzU0hUS1NONk5wREZPTmt6Z3lROVlKWVlKVksxQ3NjZFhCdmROZmc?oc=5",
+   "source": "npt.com.vn",
+   "group": "EVNNPT",
+   "topic": "Dự án",
+   "date": "2026-11-28T08:00:00+00:00"
   }
  ]
 }
