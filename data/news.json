@@ -1,8 +1,28 @@
 {
- "updated": "2026-12-19T05:51:38.020242+00:00",
+ "updated": "2026-12-19T15:40:19.660745+00:00",
  "count": 300,
  "errors": [],
  "items": [
+  {
+   "title": "Cơ quan EVNNPT tổ chức Ngày hội văn hóa Việt Nam chào mừng 72 năm Ngày truyền thống ngành Điện",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORGhHYUg1Y041Rm9IWUdJcllxSGxpWUFKNWttY1pyTkRkWFMwZVRmc1d6NHdwZ09ReW9JVGJiSXlFSlBpaFFXbGhkYnNYWGU5SzhyMkhMb19vOWZmeGFjM3RKNFVmR2UyRzRnUFBpQl9GV0YzVUxTN3lEbVItaWZJeklEV3NHTlNZMFU0SU5YaFY2TTRlVjduSmVieWZDZW52RGotTnRNME16ODY1QnpXcFVsaUtVR3hNSzV6c0ZoSDFIQjNwNHZCcDl2U3hMRFl0YkxnUW5vak5jaVk?oc=5",
+   "source": "npt.com.vn",
+   "group": "EVNNPT",
+   "topic": "Khác",
+   "date": "2026-12-19T11:20:00+00:00",
+   "enriched": true,
+   "url": "https://www.npt.com.vn/d6/vi-VN/news/Co-quan-EVNNPT-to-chuc-Ngay-hoi-van-hoa-Viet-Nam-chao-mung-72-nam-Ngay-truyen-thong-nganh-Dien-6-191-12929"
+  },
+  {
+   "title": "Công ty Truyền tải điện 2 gặp mặt cán bộ hưu trí nhân Ngày truyền thống ngành Điện",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY3dnT3Q5anFZS25WN3BhemY2RDhpb0lXOU9iYWIwWExoZHpFekdyU3hQNkNrVnFNU2pwcGFuVmVKNVZiRGNpS2M3TkhmMlBjWlh5LWRTM3RKVmVhZ0drVkVQeFBpZklVRTBzczNHOElFSWkzZzlDMnBNVVhfd1BpYlNjcFJqZkVFNnhVT0FBb2cxUW5YR2FPWmtaWS1jaWIwLTZrR1F1R2R3cGYwYmlnQ0ZOTUx0LVhzUW9hVVktUHR2eFlISDhaR1RvSQ?oc=5",
+   "source": "npt.com.vn",
+   "group": "EVNNPT",
+   "topic": "Khác",
+   "date": "2026-12-19T11:00:00+00:00",
+   "enriched": true,
+   "url": "https://www.npt.com.vn/d6/vi-VN/news/Cong-ty-Truyen-tai-dien-2-gap-mat-can-bo-huu-tri-nhan-Ngay-truyen-thong-nganh-Dien-6-191-12930"
+  },
   {
    "title": "PTC3 gặp mặt, tri ân các thế hệ cán bộ lãnh đạo qua các thời kỳ",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMGM1WGdCN1NpNWtFbTQ3bGFpdm9SYV9UczRDVng1SE9YeWkzLTF4Mml1WGo2WDdtaHAyVHlYejJreVpNa2IxeHFRZzY0MUpSdWF2QlRNME93SlRIR3FfUGNFUnpKdHFyY29kbS1heXRCOFQzczdHNjMxMm8yTHQ4LXAwQkZEM0UwOHcyM1VZLXlGZUh6X2pOYUpoS1ZUU3JUYmxRVXR2RWNCWnhqb0YzTA?oc=5",
@@ -81,6 +101,16 @@
    "date": "2026-12-18T04:38:00+00:00",
    "enriched": true,
    "url": "https://www.evn.com.vn/d/vi-VN/news/Dong-dien-Tram-bien-ap-220kV-Chan-May-tang-cuong-cap-dien-cho-phia-Nam-TP-Hue-60-13-510738"
+  },
+  {
+   "title": "Đẩy mạnh giao quyền tự chủ; rà soát, sắp xếp mạng lưới trường, lớp; chuẩn hóa đội ngũ nhà giáo",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQenl6M2hCTXVTOTdZMnNSSkhvMDVTREhtRDhKcS1QVGZTNjhGOXhRVHlpUTJKSUVPSDF4Q2hsVmJqS2l6cnE5MWFTOWl2ZjNZclo2djNYYVMyRVhCb01lOFZMaU9uMUZObnVva3p3VG05UmprV2tFR2psY1RkMHR4dFFoSmpHMVJ4MUVYeVpheElxcUNWR0Z5S0JhLXBCaWdaTnp2cEZSVTFGUEpWenVUSVRjb2h4UjMwT3owOTN5c2YwRi1GRzlCSEVpcDhPeFR3WEhyNVNWY2dkYnZ3alZRRzJqbw?oc=5",
+   "source": "xaydungchinhsach.chinhphu.vn",
+   "group": "Chính phủ",
+   "topic": "Khác",
+   "date": "2026-12-18T04:07:00+00:00",
+   "enriched": true,
+   "url": "https://xaydungchinhsach.chinhphu.vn/day-manh-giao-quyen-tu-chu-ra-soat-sap-xep-mang-luoi-truong-lop-chuan-hoa-doi-ngu-nha-giao-11926121810325605.htm"
   },
   {
    "title": "Công đoàn Công ty Điện lực Sơn La sẽ hỗ trợ 120 triệu đồng cho hai trẻ em mồ côi",
@@ -2860,36 +2890,6 @@
    "date": "2026-12-02T01:00:00+00:00",
    "enriched": true,
    "url": "https://www.npt.com.vn/d6/vi-VN/news/PTC3-trao-giai-Cuoc-thi-tim-kiem-y-tuong-sang-kien-trong-ung-dung-khoa-hoc-cong-nghe-va-chuyen-doi-so-6-191-12876"
-  },
-  {
-   "title": "Thúc đẩy tiến độ nhà máy nhiệt điện Ô Môn II",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRFBtcFdXZXp5V2xJRlp5ckZFSmNreUM0RnZUbHdXOV91MThBR1dydWNBTGFaQVFXYnhvV1pxTmMyVU5saXZUWWVpeVRzVXhPYTRvYUp1aURWcmp0SnliN0RwZTdiVXVaT1hpMHFjRTI3a1BHaUp6VWpKWUhTR2M3bWJONTNBMDItbURXTzE0Zw?oc=5",
-   "source": "media.chinhphu.vn",
-   "group": "Chính phủ",
-   "topic": "Dự án",
-   "date": "2026-12-01T15:43:00+00:00",
-   "enriched": true,
-   "url": "https://media.chinhphu.vn/video/thuc-day-tien-do-nha-may-nhiet-dien-o-mon-ii-27658.htm"
-  },
-  {
-   "title": "Đóng điện thành công máy biến áp AT2, hoàn thành dự án Nâng công suất Trạm biến áp 500kV Di Linh",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOGZyUzhFbGFsTEdCeVh4bXRkMFREcFpRX2xJeWVNLVlNUEdoaGlZNGdUSkJsXzQ5OE8tNC1WczF2cVpWVWUxaVdqUVZmcFhvajlZaE5YRzcxLUJPVFowdjhZa21MeGppc0RjczVJZlFyb2pTUTE4QkZNU3dqdVlydk5vTmtkTmdId1d6bThRTS1FSmVmNUpEcGpoU2ZsaTFsbUtjakRwSGVZWW55Q1lOTFY1b2VMcXBIWHZZZHBFcHY2eEtWdTdNV0g4X2dmQ3JSbUtVZnlsOFRGVmNm?oc=5",
-   "source": "npt.com.vn",
-   "group": "EVNNPT",
-   "topic": "Dự án",
-   "date": "2026-12-01T14:05:00+00:00",
-   "enriched": true,
-   "url": "https://www.npt.com.vn/d6/vi-VN/news/Dong-dien-thanh-cong-may-bien-ap-AT2-hoan-thanh-du-an-Nang-cong-suat-Tram-bien-ap-500kV-Di-Linh-6-191-12875"
-  },
-  {
-   "title": "Bộ Công Thương trao giải Cuộc thi ‘Tìm hiểu pháp luật về sử dụng năng lượng tiết kiệm và hiệu quả’ năm 2026",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMnJoWExlWi1GNW5tN3NFLW9vMml2NFpKVWd1MEpFSFFYWHF6WXowNHZMSXBheThiNDMyNFMtMW11em44QjBDTl9zM0NEY1NoelRaUlJMZ1MxSEk3T2w4ZWdGZkRFY09NTGJ6TF9LOHRZV2N3VWhrWDRPNXBKSWhUWHRBc1puWVFjS3R0NV9jTUI1V3pPWVJLOFhlai1vM014QzB2WjFkM2twNFd6dk0zX3hoR083X1VsaVZrcWhMMzNueE1mWjJ1ckRXOTRKb01ZcGlQXw?oc=5",
-   "source": "moit.gov.vn",
-   "group": "Bộ Công Thương",
-   "topic": "Chính sách",
-   "date": "2026-12-01T12:44:25+00:00",
-   "enriched": true,
-   "url": "https://moit.gov.vn/tin-tuc/bo-cong-thuong-trao-giai-cuoc-thi-tim-hieu-phap-luat-ve-su-dung-nang-luong-tiet-kiem-va-hieu-qua-nam-2026.html"
   }
  ]
 }
